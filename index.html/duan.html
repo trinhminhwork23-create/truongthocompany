@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dự Án Tiêu Biểu - Công Ty TNHH Vật Tư Nội Thất Trường Thọ</title>
+  <meta name="description" content="Khám phá các dự án tiêu biểu của Trường Thọ - Chất lượng thi công chuyên nghiệp với vật liệu KNAUF, Vĩnh Tường, Daiichi">
+  <meta name="keywords" content="dự án thạch cao, thi công trần thạch cao, dự án nội thất, knauf project">
+  <link rel="canonical" href="https://truongthocompany.com.vn/duan.html">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .knauf-header {
+      background: var(--knauf-gradient);
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+      transition: transform 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+    .header-hidden { transform: translateY(-100%); }
+    .header-visible { transform: translateY(0); }
+
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    .dropdown-menu {
+      background: white;
+      border: 1px solid var(--knauf-gray);
+    }
+
+    /* Buttons */
+    .knauf-btn-primary {
+      background: var(--knauf-gradient);
+      color: white;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .knauf-btn-primary:hover {
+      background: var(--knauf-gradient-light);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+    }
+
+    .knauf-btn-secondary {
+      background: linear-gradient(135deg, var(--knauf-orange), var(--knauf-orange-dark));
+      color: white;
+      box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+      transition: all 0.3s;
+    }
+
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: var(--knauf-gradient);
+      padding: 100px 0;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    }
+
+    /* Filter Tabs */
+    .filter-tabs {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .filter-tab {
+      padding: 12px 24px;
+      border: 2px solid var(--knauf-blue);
+      border-radius: 25px;
+      background: white;
+      color: var(--knauf-blue);
+      cursor: pointer;
+      transition: all 0.3s;
+      font-weight: 600;
+    }
+    .filter-tab.active, .filter-tab:hover {
+      background: var(--knauf-blue);
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    /* Project Grid */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .project-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transition: all 0.4s;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .project-card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .project-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(37, 99, 235, 0.2);
+    }
+
+    .project-image {
+      position: relative;
+      height: 250px;
+      overflow: hidden;
+    }
+    .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .project-card:hover .project-image img {
+      transform: scale(1.1);
+    }
+    .project-badge {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: var(--knauf-orange);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 15px;
+      font-size: 0.8rem;
+      font-weight: bold;
+    }
+
+    /* Stats Section */
+    .stats-section {
+      background: var(--knauf-blue);
+      color: white;
+      padding: 80px 0;
+      margin: 80px 0;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      text-align: center;
+    }
+    .stat-item {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s;
+    }
+    .stat-item.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .stat-number {
+      font-size: 3rem;
+      font-weight: bold;
+      color: var(--knauf-orange);
+      display: block;
+    }
+
+    /* Timeline */
+    .timeline-section {
+      padding: 80px 0;
+      background: white;
+    }
+    .timeline {
+      position: relative;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      height: 100%;
+      width: 4px;
+      background: var(--knauf-blue);
+      transform: translateX(-50%);
+    }
+    .timeline-item {
+      position: relative;
+      margin-bottom: 50px;
+      opacity: 0;
+      transform: translateX(-50px);
+      transition: all 0.6s;
+    }
+    .timeline-item.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    .timeline-item:nth-child(even) {
+      transform: translateX(50px);
+    }
+    .timeline-item:nth-child(even).show {
+      transform: translateX(0);
+    }
+    .timeline-content {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 45%;
+      position: relative;
+    }
+    .timeline-item:nth-child(even) .timeline-content {
+      margin-left: auto;
+    }
+    .timeline-number {
+      position: absolute;
+      left: 50%;
+      top: 30px;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 40px;
+      background: var(--knauf-orange);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      z-index: 2;
+    }
+
+    /* Animation Classes */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .title-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .title-underline:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 50%;
+      height: 3px;
+      background: var(--knauf-orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.6s ease;
+    }
+    .title-underline.show:after {
+      transform: scaleX(1);
+    }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      background: var(--knauf-orange);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    }
+
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .text-contrast {
+      color: #222;
+    }
+
+    @media (max-width: 768px) {
+      .timeline-content {
+        width: 80%;
+        margin: 0 auto !important;
+      }
+      .timeline::before {
+        left: 20px;
+      }
+      .timeline-number {
+        left: 20px;
+      }
+      .project-grid {
+        grid-template-columns: 1fr;
+      }
+      .filter-tabs {
+        justify-content: center;
+      }
+      .back-to-top {
+        bottom: 4rem;
+        right: 1rem;
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .knauf-header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .knauf-header nav.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" aria-label="Lên đầu trang">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://zalo.me/0901500299" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="Zalo"><i class="fab fa-zalo"></i></a>
+        <div class="search-box flex items-center">
+          <input type="text" placeholder="Tìm kiếm..." aria-label="Tìm kiếm sản phẩm">
+          <button aria-label="Tìm kiếm"><i class="fas fa-search text-gray-500"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10" loading="lazy">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </a>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Xương trần/vách</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Sàn gỗ, nhựa</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhựa các loại</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhôm các loại</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm chịu nước bê tông</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded bg-white/20 hover:bg-white/30 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container mx-auto px-6 text-center">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight fade-in-up">
+          DỰ ÁN <span class="text-[var(--knauf-orange)]">TIÊU BIỂU</span>
+        </h1>
+        <p class="text-xl max-w-2xl mx-auto mb-8 opacity-90 fade-in-up">
+          Chất lượng khẳng định thương hiệu - Hơn 50 dự án hoàn thành với vật liệu chính hãng KNAUF, Vĩnh Tường, Daiichi
+        </p>
+        <div class="fade-in-up">
+          <a href="#projects" class="knauf-btn-primary px-8 py-3 rounded-full font-bold transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:bg-blue-600">
+            Khám phá dự án <i class="fas fa-arrow-down ml-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container mx-auto px-6">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number" data-count="10000">0</span>
+          <div class="stat-label">Dự án hoàn thành</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="100000">0</span>
+          <div class="stat-label">m² thi công</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="98">0</span>
+          <div class="stat-label">% khách hàng hài lòng</div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="10">0</span>
+          <div class="stat-label">năm kinh nghiệm</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-16 bg-[var(--knauf-cream-light)]">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12 fade-in-up">
+        <h2 class="text-3xl font-bold mb-3 text-[var(--knauf-text)]">CÁC DỰ ÁN <span class="text-[var(--knauf-blue)] title-underline">NỔI BẬT</span></h2>
+        <div class="w-20 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+        <p class="mt-4 text-[var(--knauf-text-light)] max-w-2xl mx-auto">
+          Từ nhà ở dân dụng đến công trình lớn, chúng tôi luôn đảm bảo chất lượng thi công cao nhất
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs fade-in-up">
+        <div class="filter-tab active" data-filter="all">Tất cả</div>
+        <div class="filter-tab" data-filter="residential">Nhà ở</div>
+        <div class="filter-tab" data-filter="office">Văn phòng</div>
+        <div class="filter-tab" data-filter="hotel">Khách sạn</div>
+        <div class="filter-tab" data-filter="public">Công trình công cộng</div>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="project-grid">
+        <div class="project-card" data-category="residential">
+          <div class="project-image">
+            <img src="anhtranslide1.png" alt="Biệt thự cao cấp" loading="lazy">
+            <div class="project-badge">Hoàn thành</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Biệt thự cao cấp Hạ Long</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Hạ Long</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2024</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>300m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Thi công trần thạch cao KNAUF StandardShield cho toàn bộ biệt thự 3 tầng. Sử dụng xương trần CD/UD chính hãng, đảm bảo độ bền và thẩm mỹ cao.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="office">
+          <div class="project-image">
+            <img src="anhtranslide2.png" alt="Văn phòng hiện đại" loading="lazy">
+            <div class="project-badge">Hoàn thành</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Tòa nhà văn phòng Cẩm Phả</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Cẩm Phả</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2023</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>500m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Thi công hệ thống trần chìm Vĩnh Tường PRO cho 5 tầng văn phòng. Kết hợp với hệ thống điện và điều hòa tích hợp hoàn hảo.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="hotel">
+          <div class="project-image">
+            <img src="anhtranslide4.png" alt="Khách sạn sang trọng" loading="lazy">
+            <div class="project-badge">Hoàn thành</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Khách sạn 4 sao Quảng Ninh</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Quảng Ninh</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2023</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>800m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Thi công trần thạch cao chống ẩm KNAUF MoistShield cho 50 phòng khách sạn. Đảm bảo tiêu chuẩn khách sạn 4 sao về chất lượng và thẩm mỹ.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="public">
+          <div class="project-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvX5pvEX8_Zg7uChhY5BFaTpzbOjdjglkd_Q&s" alt="Trường học" loading="lazy">
+            <div class="project-badge">Hoàn thành</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Trường THPT Quảng Ninh</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Quảng Ninh</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2022</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>1200m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Thi công trần thạch cao tiêu âm Vĩnh Tường cho 20 phòng học. Đảm bảo tiêu chuẩn âm thanh và an toàn cho môi trường giáo dục.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-image">
+            <img src="anhtranslide3.png" alt="Chung cư cao cấp" loading="lazy">
+            <div class="project-badge">Đang thi công</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">Chung cư Sun Grand City</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Hạ Long</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2024</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>2000m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Dự án lớn nhất năm 2024 - Thi công trần thạch cao cho 100 căn hộ cao cấp. Sử dụng vật liệu KNAUF FireShield đảm bảo an toàn PCCC.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="office">
+          <div class="project-image">
+            <img src="https://titangroup.vn/wp-content/uploads/dia-diem-mua-sam-hut-khach-o-ha-long-vincom.jpg" alt="Trung tâm thương mại" loading="lazy">
+            <div class="project-badge">Hoàn thành</div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">TTTM Vincom Hạ Long</h3>
+            <div class="flex items-center text-sm text-gray-500 mb-3">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              <span>Hạ Long</span>
+              <i class="fas fa-calendar ml-4 mr-2"></i>
+              <span>2023</span>
+              <i class="fas fa-expand-arrows-alt ml-4 mr-2"></i>
+              <span>1500m²</span>
+            </div>
+            <p class="text-gray-600 mb-4">
+              Thi công hệ thống trần thả Vĩnh Tường TOPLINE cho khu vực food court và các cửa hàng. Thiết kế hiện đại, tích hợp hệ thống kỹ thuật.
+            </p>
+            <a href="#" class="knauf-btn-primary px-6 py-2 rounded-full font-medium btn-hover-effect">
+              Xem chi tiết <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Section -->
+  <section class="timeline-section">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16 fade-in-up">
+        <h2 class="text-3xl font-bold mb-3 text-[var(--knauf-text)]">QUY TRÌNH <span class="text-[var(--knauf-blue)] title-underline">THI CÔNG</span></h2>
+        <div class="w-20 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+        <p class="mt-4 text-[var(--knauf-text-light)] max-w-2xl mx-auto">
+          Quy trình thi công chuyên nghiệp 4 bước đảm bảo chất lượng và tiến độ
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-number">1</div>
+          <div class="timeline-content">
+            <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-3">Khảo sát & Tư vấn</h3>
+            <p class="text-[var(--knauf-text-light)]">
+              Đội ngũ kỹ thuật khảo sát thực tế, đo đạc chính xác và tư vấn giải pháp tối ưu cho từng công trình.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-number">2</div>
+          <div class="timeline-content">
+            <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-3">Thiết kế & Báo giá</h3>
+            <p class="text-[var(--knauf-text-light)]">
+              Lập bản vẽ thiết kế chi tiết, báo giá minh bạch với vật liệu chính hãng KNAUF, Vĩnh Tường, Daiichi.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-number">3</div>
+          <div class="timeline-content">
+            <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-3">Thi công chuyên nghiệp</h3>
+            <p class="text-[var(--knauf-text-light)]">
+              Đội thợ có chứng chỉ thi công theo đúng tiêu chuẩn kỹ thuật, đảm bảo tiến độ và chất lượng.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-number">4</div>
+          <div class="timeline-content">
+            <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-3">Nghiệm thu & Bảo hành</h3>
+            <p class="text-[var(--knauf-text-light)]">
+              Nghiệm thu công trình cùng khách hàng, bàn giao và cam kết bảo hành dài hạn theo tiêu chuẩn.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mb-3" loading="lazy">
+          <p class="opacity-90">Công Ty TNHH Vật Tư Nội Thất Trường Thọ</p>
+          
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://zalo.me/0901500299" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Zalo">
+              <i class="fab fa-zalo"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">KHO HÀNG</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Hạ Long: Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Cẩm Phả: Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-[var(--knauf-orange)]"></i>
+              truongthocompany2020@gmail.com
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md" aria-label="Đăng ký">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm">
+        <p>© 2020 Công Ty TNHH Vật Tư Nội Thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+
+    // Scroll animations
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+            
+            // Animate stats counter
+            if (entry.target.classList.contains('stat-item')) {
+              const counter = entry.target.querySelector('.stat-number');
+              const target = parseInt(counter.dataset.count);
+              let current = 0;
+              const increment = target / 50;
+              const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                  counter.textContent = target;
+                  clearInterval(timer);
+                } else {
+                  counter.textContent = Math.floor(current);
+                }
+              }, 30);
+            }
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .title-underline, .project-card, .stat-item, .timeline-item').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    // Filter functionality
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        filterTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        
+        const filter = tab.dataset.filter;
+        
+        projectCards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'block';
+            setTimeout(() => card.classList.add('show'), 100);
+          } else {
+            card.classList.remove('show');
+            setTimeout(() => card.style.display = 'none', 300);
+          }
+        });
+      });
+    });
+
+    // Initialize animations
+    window.addEventListener('load', () => {
+      animateOnScroll();
+      setTimeout(() => {
+        projectCards.forEach((card, index) => {
+          setTimeout(() => {
+            card.classList.add('show');
+          }, index * 100);
+        });
+      }, 500);
+    });
+
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    let scrollTimeout;
+    
+    function handleScroll() {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    }
+    
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 50);
+    });
+
+    // Back to top button
+    const backToTopButton = document.querySelector('.back-to-top');
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.knauf-header nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+      });
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

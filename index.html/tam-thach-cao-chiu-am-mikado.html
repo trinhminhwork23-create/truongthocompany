@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tấm Thạch Cao Chịu Ẩm MIKADO | Trường Thọ Quảng Ninh</title>
+  <meta name="description" content="Tấm thạch cao chịu ẩm MIKADO chính hãng. Có 2 độ dày 9mm và 12.5mm. Chống ẩm hiệu quả, chất lượng cao, giá tốt.">
+  <meta name="keywords" content="tấm thạch cao mikado chịu ẩm, mikado moisture, tấm thạch cao chống ẩm 9mm, tấm thạch cao chống ẩm 12.5mm">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    .knauf-header {
+      background-color: var(--knauf-blue);
+      box-shadow: 0 2px 15px rgba(107, 154, 196, 0.15);
+      transition: transform 0.3s ease;
+    }
+    .header-hidden { transform: translateY(-100%); }
+    .header-visible { transform: translateY(0); }
+
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    .dropdown-menu {
+      background: white;
+      border: 1px solid var(--knauf-gray);
+    }
+
+    .knauf-btn-primary {
+      background-color: var(--knauf-blue);
+      color: white;
+      transition: all 0.3s;
+    }
+    .knauf-btn-primary:hover {
+      background-color: var(--knauf-blue-dark);
+      transform: translateY(-2px);
+    }
+
+    .main-image {
+      width: 100%;
+      height: 450px;
+      border-radius: 15px;
+      background: white;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    .breadcrumb {
+      background: white;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .quantity-input {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+    }
+    .quantity-input button {
+      width: 40px;
+      height: 40px;
+      border: none;
+      background: var(--knauf-gray);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .quantity-input button:hover {
+      background: var(--knauf-blue);
+      color: white;
+    }
+    .quantity-input input {
+      width: 60px;
+      height: 40px;
+      text-align: center;
+      border: none;
+      outline: none;
+      background: white;
+    }
+
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-left.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-right.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border: 2px solid var(--knauf-gray);
+      border-radius: 8px;
+      background: white;
+      color: var(--knauf-text);
+      cursor: pointer;
+      transition: all 0.3s;
+      font-size: 14px;
+    }
+    .filter-btn.active {
+      border-color: var(--knauf-blue);
+      background: var(--knauf-blue);
+      color: white;
+    }
+    .filter-btn:hover {
+      border-color: var(--knauf-blue);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      background: var(--knauf-orange);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    }
+
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .knauf-header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .knauf-header nav.active {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .main-image {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)]" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)]" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+        <div class="search-box flex items-center">
+          <input type="text" placeholder="Tìm kiếm..." aria-label="Tìm kiếm sản phẩm">
+          <button aria-label="Tìm kiếm"><i class="fas fa-search text-gray-500"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10" loading="lazy">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </a>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Xương trần/vách</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhôm các loại</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Các loại nhựa</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm chịu nước bê tông</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Các loại sàn</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container mx-auto px-4">
+      <nav class="text-sm">
+        <a href="index.html" class="text-[var(--knauf-blue)]">Trang chủ</a>
+        <span class="mx-2">/</span>
+        <a href="categoryproducts.html" class="text-[var(--knauf-blue)]">Sản phẩm</a>
+        <span class="mx-2">/</span>
+        <a href="tamthachcao(nhom).html" class="text-[var(--knauf-blue)]">Tấm Thạch Cao</a>
+        <span class="mx-2">/</span>
+        <span class="text-gray-600">Tấm Thạch Cao Chịu Ẩm MIKADO</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Product Filter -->
+  <section class="py-8 bg-white border-b">
+    <div class="container mx-auto px-6">
+      <h2 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">Chọn độ dày tấm thạch cao MIKADO chịu ẩm:</h2>
+      <div class="grid grid-cols-2 md:grid-cols-2 gap-3">
+        <button class="filter-btn active" onclick="selectVariant('9mm')" data-variant="9mm">
+          <i class="fas fa-umbrella mr-2"></i>9mm - Chịu ẩm
+        </button>
+        <button class="filter-btn" onclick="selectVariant('12-5mm')" data-variant="12-5mm">
+          <i class="fas fa-umbrella mr-2"></i>12.5mm - Chịu ẩm dày
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Detail -->
+  <section class="py-16 bg-[var(--knauf-cream-light)]">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Product Images -->
+        <div class="fade-in-left">
+          <div class="main-image">
+            <img src="http://mikadogypsum.com/Upload/file-anh-moi/mikado/tam-tc-ca.jpg" alt="Tấm Thạch Cao Chịu Ẩm MIKADO" class="w-full h-full object-cover rounded-lg" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Product Info -->
+        <div class="fade-in-right">
+          <h1 class="text-3xl md:text-4xl font-bold mb-4 text-[var(--knauf-text)]" id="main-title">Tấm Thạch Cao Chịu Ẩm MIKADO 9mm</h1>
+          
+          <div class="flex items-center mb-6">
+            <div class="flex text-yellow-400 mr-3">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <span class="text-gray-600 mr-4" id="review-count">(36 đánh giá)</span>
+            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-semibold">Còn hàng</span>
+            <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-semibold ml-2">Chịu ẩm</span>
+          </div>
+          
+          <div class="bg-gradient-to-r from-green-50 to-teal-50 p-6 rounded-lg mb-6 border-l-4 border-green-600">
+            <div class="text-3xl font-bold text-green-700 mb-2">
+              <i class="fas fa-umbrella mr-2"></i>MIKADO CHỊU ẨM
+            </div>
+            <p class="text-[var(--knauf-orange)] font-semibold text-lg" id="variant-subtitle">9mm - Chống ẩm hiệu quả</p>
+            <p class="text-sm text-gray-600 mt-2">Phù hợp cho khu vực ẩm ướt</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+            <h3 class="text-lg font-bold mb-4 text-[var(--knauf-blue)]">Thông tin sản phẩm</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="flex items-center">
+                <i class="fas fa-tag text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Thương hiệu:</span>
+                  <span class="ml-2 bg-green-600 text-white px-2 py-1 rounded text-sm">MIKADO</span>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-ruler-combined text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Kích thước:</span>
+                  <span class="ml-2" id="size-info">1200 x 2400 x 9mm</span>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-umbrella text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Loại:</span>
+                  <span class="ml-2">Chịu ẩm</span>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-home text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Ứng dụng:</span>
+                  <span class="ml-2">Khu vực ẩm ướt</span>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-weight text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Trọng lượng:</span>
+                  <span class="ml-2" id="weight-info">≈ 9.0 kg/m²</span>
+                </div>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-droplet text-[var(--knauf-orange)] mr-3"></i>
+                <div>
+                  <span class="font-semibold">Độ hút nước:</span>
+                  <span class="ml-2" id="water-absorption">≤ 10%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center space-x-4 mb-6 bg-white p-4 rounded-lg shadow-md">
+            <span class="font-semibold text-[var(--knauf-blue)]">Số lượng:</span>
+            <div class="quantity-input">
+              <button onclick="decreaseQuantity()" class="hover:bg-[var(--knauf-blue)] hover:text-white">
+                <i class="fas fa-minus"></i>
+              </button>
+              <input type="number" id="quantity" value="1" min="1">
+              <button onclick="increaseQuantity()" class="hover:bg-[var(--knauf-blue)] hover:text-white">
+                <i class="fas fa-plus"></i>
+              </button>
+            </div>
+            <span class="text-gray-600">tấm</span>
+            <div class="ml-auto text-sm text-gray-600">
+              <i class="fas fa-truck mr-1"></i>Giao hàng miễn phí từ 15 tấm
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <button class="knauf-btn-primary px-8 py-4 rounded-lg font-bold btn-hover-effect transition-all hover:shadow-lg">
+              <i class="fas fa-phone-alt mr-2"></i> Liên hệ báo giá
+            </button>
+            <button class="bg-[var(--knauf-orange)] text-white px-8 py-4 rounded-lg font-bold btn-hover-effect transition-all hover:shadow-lg hover:bg-opacity-90">
+              <i class="fas fa-heart mr-2"></i> Yêu thích
+            </button>
+          </div>
+          
+          <div class="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
+            <div class="flex items-center text-green-800">
+              <i class="fas fa-umbrella mr-2"></i>
+              <span class="font-semibold">Ưu điểm vượt trội:</span>
+            </div>
+            <ul class="mt-2 text-sm text-green-700 space-y-1" id="advantages-list">
+              <li><i class="fas fa-check mr-2"></i>Chống ẩm hiệu quả, độ hút nước ≤ 10%</li>
+              <li><i class="fas fa-check mr-2"></i>Phù hợp cho phòng tắm, bếp</li>
+              <li><i class="fas fa-check mr-2"></i>Không nấm mốc, không biến dạng</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Tabs -->
+      <div class="mt-16">
+        <div class="border-b border-gray-200">
+          <nav class="flex space-x-8">
+            <button class="tab-btn py-4 px-1 border-b-2 border-[var(--knauf-blue)] text-[var(--knauf-blue)] font-medium" onclick="showTab('description')">
+              Mô tả sản phẩm
+            </button>
+            <button class="tab-btn py-4 px-1 border-b-2 border-transparent text-gray-500 hover:text-gray-700" onclick="showTab('specifications')">
+              Thông số kỹ thuật
+            </button>
+            <button class="tab-btn py-4 px-1 border-b-2 border-transparent text-gray-500 hover:text-gray-700" onclick="showTab('reviews')">
+              Đánh giá (<span id="tab-review-count">36</span>)
+            </button>
+          </nav>
+        </div>
+
+        <div class="py-8">
+          <div id="description" class="tab-content active">
+            <div class="prose max-w-none">
+              <h3 class="text-xl font-bold mb-4" id="desc-title">Tấm Thạch Cao Chịu Ẩm MIKADO 9mm</h3>
+              <p class="mb-4" id="desc-content">Tấm thạch cao chịu ẩm MIKADO 9mm là sản phẩm tấm thạch cao chuyên dụng với khả năng chống ẩm hiệu quả. Sản phẩm được thiết kế đặc biệt để sử dụng trong các khu vực có độ ẩm cao như phòng tắm, bếp, hầm basement.</p>
+              
+              <h4 class="font-bold mb-2">Ưu điểm nổi bật:</h4>
+              <ul class="list-disc pl-6 mb-4" id="desc-advantages">
+                <li>Chống ẩm hiệu quả, độ hút nước ≤ 10%</li>
+                <li>Phù hợp cho phòng tắm, bếp</li>
+                <li>Không nấm mốc, không biến dạng</li>
+                <li>Bề mặt nhẵn, dễ thi công</li>
+                <li>Độ bền cao trong môi trường ẩm ướt</li>
+                <li>An toàn cho sức khỏe</li>
+              </ul>
+
+              <h4 class="font-bold mb-2">Ứng dụng:</h4>
+              <ul class="list-disc pl-6" id="desc-applications">
+                <li>Trần phòng tắm</li>
+                <li>Trần bếp gia đình</li>
+                <li>Vách ngăn khu vực ẩm ướt</li>
+                <li>Hầm basement</li>
+                <li>Các khu vực có độ ẩm cao</li>
+              </ul>
+            </div>
+          </div>
+
+          <div id="specifications" class="tab-content">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <h4 class="font-bold mb-4">Thông số kỹ thuật</h4>
+                <table class="w-full border-collapse border border-gray-300">
+                  <tr>
+                    <td class="border border-gray-300 px-4 py-2 font-semibold bg-gray-50">Kích thước</td>
+                    <td class="border border-gray-300 px-4 py-2" id="spec-size">1200 x 2400 x 9mm</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-gray-300 px-4 py-2 font-semibold bg-gray-50">Trọng lượng</td>
+                    <td class="border border-gray-300 px-4 py-2" id="spec-weight">≈ 9.0 kg/m²</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-gray-300 px-4 py-2 font-semibold bg-gray-50">Độ hút nước</td>
+                    <td class="border border-gray-300 px-4 py-2" id="spec-water">≤ 10%</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-gray-300 px-4 py-2 font-semibold bg-gray-50">Độ bền uốn</td>
+                    <td class="border border-gray-300 px-4 py-2" id="spec-strength">≥ 450N</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-gray-300 px-4 py-2 font-semibold bg-gray-50">Màu sắc</td>
+                    <td class="border border-gray-300 px-4 py-2">Xanh lá nhạt</td>
+                  </tr>
+                </table>
+              </div>
+              <div>
+                <h4 class="font-bold mb-4">Tiêu chuẩn chất lượng</h4>
+                <ul class="space-y-2">
+                  <li><i class="fas fa-check text-green-500 mr-2"></i> TCVN 8827:2011</li>
+                  <li><i class="fas fa-check text-green-500 mr-2"></i> ISO 9001:2015</li>
+                  <li><i class="fas fa-check text-green-500 mr-2"></i> Chứng nhận chống ẩm</li>
+                  <li><i class="fas fa-check text-green-500 mr-2"></i> An toàn môi trường</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div id="reviews" class="tab-content">
+            <div class="space-y-6" id="reviews-container">
+              <div class="border-b pb-6">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                    H
+                  </div>
+                  <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                      <span class="font-semibold mr-2">Anh Hùng</span>
+                      <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600">Tấm thạch cao chịu ẩm MIKADO rất tốt cho phòng tắm. Sau 2 năm sử dụng vẫn không có dấu hiệu nấm mốc.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="border-b pb-6">
+                <div class="flex items-start space-x-4">
+                  <div class="w-12 h-12 bg-[var(--knauf-orange)] rounded-full flex items-center justify-center text-white font-bold">
+                    M
+                  </div>
+                  <div class="flex-1">
+                    <div class="flex items-center mb-2">
+                      <span class="font-semibold mr-2">Chị Mai</span>
+                      <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                      </div>
+                    </div>
+                    <p class="text-gray-600">Chất lượng chống ẩm tuyệt vời. Sử dụng cho trần bếp, rất hài lòng với độ bền.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mb-3" loading="lazy">
+          <p class="opacity-90">Công Ty TNHH Vật Tư Nội Thất Trường Thọ</p>
+          
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+              <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">KHO HÀNG</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Hạ Long: Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Cẩm Phả: Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-[var(--knauf-orange)]"></i>
+              truongthocompany2020@gmail.com
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md" aria-label="Đăng ký">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm">
+        <p>© 2020 Công Ty TNHH Vật Tư Nội Thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" aria-label="Lên đầu trang">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script>
+    // Product variants data
+    const variants = {
+      '9mm': {
+        title: 'Tấm Thạch Cao Chịu Ẩm MIKADO 9mm',
+        productTitle: 'MIKADO Chịu Ẩm 9mm',
+        subtitle: '9mm - Chống ẩm hiệu quả',
+        size: '1200 x 2400 x 9mm',
+        weight: '≈ 9.0 kg/m²',
+        waterAbsorption: '≤ 10%',
+        strength: '≥ 450N',
+        reviews: 36,
+        description: 'Tấm thạch cao chịu ẩm MIKADO 9mm là sản phẩm tấm thạch cao chuyên dụng với khả năng chống ẩm hiệu quả. Sản phẩm được thiết kế đặc biệt để sử dụng trong các khu vực có độ ẩm cao như phòng tắm, bếp, hầm basement.',
+        advantages: [
+          'Chống ẩm hiệu quả, độ hút nước ≤ 10%',
+          'Phù hợp cho phòng tắm, bếp',
+          'Không nấm mốc, không biến dạng'
+        ],
+        descAdvantages: [
+          'Chống ẩm hiệu quả, độ hút nước ≤ 10%',
+          'Phù hợp cho phòng tắm, bếp',
+          'Không nấm mốc, không biến dạng',
+          'Bề mặt nhẵn, dễ thi công',
+          'Độ bền cao trong môi trường ẩm ướt',
+          'An toàn cho sức khỏe'
+        ],
+        applications: [
+          'Trần phòng tắm',
+          'Trần bếp gia đình',
+          'Vách ngăn khu vực ẩm ướt',
+          'Hầm basement',
+          'Các khu vực có độ ẩm cao'
+        ]
+      },
+      '12-5mm': {
+        title: 'Tấm Thạch Cao Chịu Ẩm MIKADO 12.5mm',
+        productTitle: 'MIKADO Chịu Ẩm 12.5mm',
+        subtitle: '12.5mm - Chịu ẩm dày hơn',
+        size: '1200 x 2400 x 12.5mm',
+        weight: '≈ 11.5 kg/m²',
+        waterAbsorption: '≤ 8%',
+        strength: '≥ 600N',
+        reviews: 31,
+        description: 'Tấm thạch cao chịu ẩm MIKADO 12.5mm với độ dày lớn hơn, mang lại khả năng chống ẩm vượt trội và độ bền cao hơn. Phù hợp cho các ứng dụng yêu cầu khả năng chịu ẩm cao và độ chắc chắn lớn.',
+        advantages: [
+          'Độ dày 12.5mm chống ẩm vượt trội',
+          'Chịu lực cao, độ bền tốt hơn',
+          'Phù hợp cho công trình yêu cầu cao'
+        ],
+        descAdvantages: [
+          'Độ dày 12.5mm chống ẩm vượt trội',
+          'Chịu lực cao, độ bền tốt hơn',
+          'Độ hút nước thấp hơn ≤ 8%',
+          'Phù hợp cho công trình yêu cầu cao',
+          'Cách âm tốt hơn nhờ độ dày lớn',
+          'Không biến dạng trong môi trường khắc nghiệt'
+        ],
+        applications: [
+          'Trần phòng tắm cao cấp',
+          'Trần bếp thương mại',
+          'Vách ngăn khu vực ẩm ướt lớn',
+          'Hầm basement, tầng hầm',
+          'Công trình yêu cầu chống ẩm cao'
+        ]
+      }
+    };
+
+    // Select variant function
+    function selectVariant(variantKey) {
+      // Update active filter button
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('active');
+      });
+      document.querySelector(`[data-variant="${variantKey}"]`).classList.add('active');
+
+      // Get variant data
+      const variant = variants[variantKey];
+
+      // Update product information
+      document.getElementById('main-title').textContent = variant.title;
+      document.getElementById('product-title').textContent = variant.productTitle;
+      document.getElementById('variant-subtitle').textContent = variant.subtitle;
+      document.getElementById('size-info').textContent = variant.size;
+      document.getElementById('weight-info').textContent = variant.weight;
+      document.getElementById('water-absorption').textContent = variant.waterAbsorption;
+      document.getElementById('review-count').textContent = `(${variant.reviews} đánh giá)`;
+      document.getElementById('tab-review-count').textContent = variant.reviews;
+      document.getElementById('desc-title').textContent = variant.title;
+      document.getElementById('desc-content').textContent = variant.description;
+      document.getElementById('spec-size').textContent = variant.size;
+      document.getElementById('spec-weight').textContent = variant.weight;
+      document.getElementById('spec-water').textContent = variant.waterAbsorption;
+      document.getElementById('spec-strength').textContent = variant.strength;
+
+      // Update advantages list
+      const advantagesList = document.getElementById('advantages-list');
+      advantagesList.innerHTML = variant.advantages.map(adv => 
+        `<li><i class="fas fa-check mr-2"></i>${adv}</li>`
+      ).join('');
+
+      // Update description advantages
+      const descAdvantages = document.getElementById('desc-advantages');
+      descAdvantages.innerHTML = variant.descAdvantages.map(adv => 
+        `<li>${adv}</li>`
+      ).join('');
+
+      // Update applications
+      const descApplications = document.getElementById('desc-applications');
+      descApplications.innerHTML = variant.applications.map(app => 
+        `<li>${app}</li>`
+      ).join('');
+    }
+
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+
+    // Change main image function
+    function changeMainImage(thumbnail) {
+      document.querySelectorAll('.thumbnail').forEach(thumb => {
+        thumb.classList.remove('active');
+      });
+      
+      thumbnail.classList.add('active');
+      
+      const mainImage = document.getElementById('main-image');
+      const icon = thumbnail.querySelector('i');
+      const iconClass = icon.className;
+      
+      if (iconClass.includes('fa-umbrella')) {
+        mainImage.innerHTML = `
+          <div class="text-center">
+            <i class="fas fa-umbrella text-8xl text-green-600 mb-4"></i>
+            <p class="text-lg font-semibold text-green-700" id="product-title">${document.getElementById('product-title').textContent}</p>
+            <p class="text-sm text-gray-600">Tấm thạch cao chịu ẩm</p>
+          </div>
+        `;
+      } else if (iconClass.includes('fa-droplet')) {
+        mainImage.innerHTML = `
+          <div class="text-center">
+            <i class="fas fa-droplet text-8xl text-green-600 mb-4"></i>
+            <p class="text-lg font-semibold text-green-700">Chống thấm nước</p>
+            <p class="text-sm text-gray-600">Độ hút nước thấp</p>
+          </div>
+        `;
+      } else if (iconClass.includes('fa-shield-alt')) {
+        mainImage.innerHTML = `
+          <div class="text-center">
+            <i class="fas fa-shield-alt text-8xl text-green-600 mb-4"></i>
+            <p class="text-lg font-semibold text-green-700">Bảo vệ chống ẩm</p>
+            <p class="text-sm text-gray-600">Hiệu quả cao</p>
+          </div>
+        `;
+      } else {
+        mainImage.innerHTML = `
+          <div class="text-center">
+            <i class="fas fa-home text-8xl text-green-600 mb-4"></i>
+            <p class="text-lg font-semibold text-green-700">Ứng dụng đa dạng</p>
+            <p class="text-sm text-gray-600">Phòng tắm, bếp, hầm</p>
+          </div>
+        `;
+      }
+    }
+
+    function showTab(tabName) {
+      document.querySelectorAll('.tab-content').forEach(tab => {
+        tab.classList.remove('active');
+      });
+      
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('border-[var(--knauf-blue)]', 'text-[var(--knauf-blue)]');
+        btn.classList.add('border-transparent', 'text-gray-500');
+      });
+      
+      document.getElementById(tabName).classList.add('active');
+      
+      event.target.classList.remove('border-transparent', 'text-gray-500');
+      event.target.classList.add('border-[var(--knauf-blue)]', 'text-[var(--knauf-blue)]');
+    }
+
+    function increaseQuantity() {
+      const input = document.getElementById('quantity');
+      input.value = parseInt(input.value) + 1;
+    }
+
+    function decreaseQuantity() {
+      const input = document.getElementById('quantity');
+      if (parseInt(input.value) > 1) {
+        input.value = parseInt(input.value) - 1;
+      }
+    }
+
+    // Scroll animations
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .fade-in, .scale-in, .title-underline').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    window.addEventListener('load', animateOnScroll);
+    window.addEventListener('scroll', animateOnScroll);
+    
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    let scrollTimeout;
+    
+    function handleScroll() {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    }
+    
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 50);
+    });
+
+    // Back to top button
+    const backToTopButton = document.querySelector('.back-to-top');
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.knauf-header nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+      });
+    }
+  </script>
+</body>
+</html>

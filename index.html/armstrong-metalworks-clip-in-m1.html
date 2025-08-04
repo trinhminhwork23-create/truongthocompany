@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trần Kim Loại Tiêu Âm Knauf (Armstrong / Metalworks) | Trường Thọ Quảng Ninh</title>
+  <meta name="description" content="Trần kim loại tiêu âm Knauf Armstrong Metalworks - 15 mẫu chất lượng cao. Clip-In, Lay-In, MicroLook, Tegular với khả năng tiêu âm vượt trội.">
+  <meta name="keywords" content="trần kim loại tiêu âm, knauf, armstrong, metalworks, clip-in, lay-in, microlook, tegular">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    .knauf-header {
+      background-color: var(--knauf-blue);
+      box-shadow: 0 2px 15px rgba(60, 115, 193, 0.15);
+      transition: transform 0.3s ease;
+    }
+    .header-hidden { transform: translateY(-100%); }
+    .header-visible { transform: translateY(0); }
+
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    .dropdown-menu {
+      background: white;
+      border: 1px solid var(--knauf-gray);
+    }
+
+    .knauf-btn-primary {
+      background-color: var(--knauf-blue);
+      color: white;
+      transition: all 0.3s;
+    }
+    .knauf-btn-primary:hover {
+      background-color: var(--knauf-blue-dark);
+      transform: translateY(-2px);
+    }
+
+    .filter-section {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .filter-group {
+      margin-bottom: 20px;
+    }
+
+    .filter-group h4 {
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: var(--knauf-blue);
+    }
+
+    .filter-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-option {
+      padding: 6px 12px;
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s;
+      font-size: 14px;
+    }
+
+    .filter-option:hover {
+      border-color: var(--knauf-blue);
+      background: var(--knauf-blue-light);
+      color: white;
+    }
+
+    .filter-option.active {
+      background: var(--knauf-blue);
+      color: white;
+      border-color: var(--knauf-blue);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      border: 1px solid #f0f0f0;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .product-image {
+      height: 200px;
+      background: linear-gradient(135deg, #e5e7eb, #f3f4f6, #d1d5db);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .product-image i {
+      font-size: 4rem;
+      color: #6b7280;
+    }
+
+    .product-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--knauf-orange);
+      color: white;
+      padding: 4px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .product-info {
+      padding: 20px;
+    }
+
+    .product-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--knauf-text);
+      line-height: 1.3;
+    }
+
+    .product-description {
+      color: var(--knauf-text-light);
+      font-size: 14px;
+      margin-bottom: 15px;
+      line-height: 1.5;
+    }
+
+    .product-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 15px;
+    }
+
+    .feature-tag {
+      background: var(--knauf-cream);
+      color: var(--knauf-text);
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .btn-contact {
+      flex: 1;
+      background: var(--knauf-blue);
+      color: white;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-contact:hover {
+      background: var(--knauf-blue-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-favorite {
+      background: white;
+      border: 2px solid var(--knauf-orange);
+      color: var(--knauf-orange);
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn-favorite:hover {
+      background: var(--knauf-orange);
+      color: white;
+    }
+
+    .results-info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .sort-options select {
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: white;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .breadcrumb {
+      background: white;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .quantity-input {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      background: white;
+    }
+    .quantity-input button {
+      width: 40px;
+      height: 40px;
+      border: none;
+      background: var(--knauf-gray);
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .quantity-input button:hover {
+      background: var(--knauf-blue);
+      color: white;
+    }
+    .quantity-input input {
+      width: 60px;
+      height: 40px;
+      text-align: center;
+      border: none;
+      outline: none;
+      background: white;
+    }
+
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-left.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-right.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      background: var(--knauf-orange);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    }
+
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .header nav.active {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .results-info {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)]" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)]" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <div class="search-box flex items-center">
+          <input type="text" placeholder="Tìm kiếm..." aria-label="Tìm kiếm sản phẩm">
+          <button aria-label="Tìm kiếm"><i class="fas fa-search text-gray-500"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10" loading="lazy">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </a>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Xương trần/vách</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhôm các loại</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Các loại nhựa</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm chịu nước bê tông</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Các loại sàn</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container mx-auto px-4">
+      <nav class="text-sm">
+        <a href="index.html" class="text-[var(--knauf-blue)]">Trang chủ</a>
+        <span class="mx-2">/</span>
+        <a href="categoryproducts.html" class="text-[var(--knauf-blue)]">Sản phẩm</a>
+        <span class="mx-2">/</span>
+        <span class="text-gray-600">Trần Kim Loại Tiêu Âm Knauf</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <section class="py-16 bg-[var(--knauf-cream-light)]">
+    <div class="container mx-auto px-6">
+      <!-- Page Header -->
+      <div class="text-center mb-12">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4 text-[var(--knauf-text)]">
+          <i class="fas fa-th-large mr-3 text-[var(--knauf-blue)]"></i>
+          Trần Kim Loại Tiêu Âm Knauf
+        </h1>
+        <p class="text-lg text-[var(--knauf-text-light)] max-w-3xl mx-auto">
+          Hệ thống trần kim loại tiêu âm Armstrong Metalworks chất lượng cao với 15 mẫu đa dạng. 
+          Giải pháp hoàn hảo cho không gian cần kiểm soát âm thanh và thẩm mỹ.
+        </p>
+      </div>
+
+      <!-- Filter Section -->
+      <div class="filter-section">
+        <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">
+          <i class="fas fa-filter mr-2"></i>Bộ lọc sản phẩm
+        </h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="filter-group">
+            <h4>Loại hệ thống</h4>
+            <div class="filter-options">
+              <div class="filter-option active" data-filter="type" data-value="all">Tất cả</div>
+              <div class="filter-option" data-filter="type" data-value="clip-in">Clip-In</div>
+              <div class="filter-option" data-filter="type" data-value="lay-in">Lay-In</div>
+              <div class="filter-option" data-filter="type" data-value="mesh">MESH</div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Chất liệu</h4>
+            <div class="filter-options">
+              <div class="filter-option active" data-filter="material" data-value="all">Tất cả</div>
+              <div class="filter-option" data-filter="material" data-value="steel">Thép</div>
+              <div class="filter-option" data-filter="material" data-value="aluminum">Nhôm</div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Tính năng tiêu âm</h4>
+            <div class="filter-options">
+              <div class="filter-option active" data-filter="acoustic" data-value="all">Tất cả</div>
+              <div class="filter-option" data-filter="acoustic" data-value="perforated">Có đục lỗ</div>
+              <div class="filter-option" data-filter="acoustic" data-value="unperforated">Không đục lỗ</div>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Kiểu dáng</h4>
+            <div class="filter-options">
+              <div class="filter-option active" data-filter="style" data-value="all">Tất cả</div>
+              <div class="filter-option" data-filter="style" data-value="microlook">MicroLook</div>
+              <div class="filter-option" data-filter="style" data-value="tegular">Tegular</div>
+              <div class="filter-option" data-filter="style" data-value="standard">Tiêu chuẩn</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 flex gap-3">
+          <button id="clearFilters" class="px-4 py-2 bg-gray-500 text-white rounded-lg hover:bg-gray-600 transition">
+            <i class="fas fa-times mr-2"></i>Xóa bộ lọc
+          </button>
+          <button id="applyFilters" class="px-4 py-2 bg-[var(--knauf-blue)] text-white rounded-lg hover:bg-[var(--knauf-blue-dark)] transition">
+            <i class="fas fa-check mr-2"></i>Áp dụng
+          </button>
+        </div>
+      </div>
+
+      <!-- Results Info -->
+      <div class="results-info">
+        <div>
+          <span id="resultCount">15</span> sản phẩm được tìm thấy
+        </div>
+        <div class="sort-options">
+          <label for="sortBy" class="mr-2">Sắp xếp theo:</label>
+          <select id="sortBy">
+            <option value="name">Tên A-Z</option>
+            <option value="type">Loại hệ thống</option>
+            <option value="material">Chất liệu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-type="clip-in" data-material="steel" data-acoustic="unperforated" data-style="standard">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_ANF-2?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Armstrong METALWORKS Clip-In M1" class="w-full h-full object-cover">
+            <div class="product-badge">M1</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Clip‑In - Unperforated (M1)</h3>
+            <p class="product-description">Hệ tấm trần thép Clip-In phẳng, không đục lỗ, dễ lắp đặt, mang lại vẻ ngoài phẳng bóng đồng nhất.</p>
+            <div class="product-features">
+              <span class="feature-tag">Clip-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">Không đục lỗ</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-type="clip-in" data-material="steel" data-acoustic="perforated" data-style="standard">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong-Bioguard-Acoustic_IN?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Clip-In M10" class="w-full h-full object-cover">
+            <div class="product-badge">M10</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Clip‑In with acoustic fleece - Perforated Rg 2516 (M10)</h3>
+            <p class="product-description">Hệ thép Clip‑In có lớp len âm thanh và đục lỗ (16%) giúp tiêu âm hiệu quả.</p>
+            <div class="product-features">
+              <span class="feature-tag">Clip-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">Đục lỗ 16%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-type="lay-in" data-material="steel" data-acoustic="unperforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_Dune-2?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Lay-In MicroLook" class="w-full h-full object-cover">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 - Unperforated</h3>
+            <p class="product-description">Tấm kim loại dạng Lay-In MicroLook, không đục lỗ, thi công tháo lắp nhanh chóng.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Không đục lỗ</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-type="lay-in" data-material="steel" data-acoustic="perforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_ANF-2?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Armstrong METALWORKS Lay-In MicroLook M2" class="w-full h-full object-cover">
+            <div class="product-badge">M2</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 with acoustic fleece - Perforated Rg 1519 (M2)</h3>
+            <p class="product-description">Tương tự như trên nhưng có len tiêu âm và lỗ đục (~19%), tăng hiệu quả âm thanh.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Đục lỗ 19%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-type="lay-in" data-material="steel" data-acoustic="perforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong-Bioguard-Acoustic_IN?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Lay-In MicroLook M9" class="w-full h-full object-cover">
+            <div class="product-badge">M9</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 with acoustic fleece - Perforated Rg 1510 (M9)</h3>
+            <p class="product-description">Lay‑In MicroLook có lớp len tiêu âm, đục lỗ khoảng 10% bề mặt.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Đục lỗ 10%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-type="lay-in" data-material="steel" data-acoustic="perforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_Dune-2?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Lay-In MicroLook" class="w-full h-full object-cover">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 with acoustic fleece - Perforated Rg 2516</h3>
+            <p class="product-description">Lay‑In MicroLook với mật độ lỗ đục cao (25%) và len tiêu âm, thích hợp không gian cần hút âm mạnh.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Đục lỗ 25%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-type="lay-in" data-material="steel" data-acoustic="perforated" data-style="tegular">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_ANF-2?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Armstrong METALWORKS Lay-In Tegular M9" class="w-full h-full object-cover">
+            <div class="product-badge">M9</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In Tegular 8 with acoustic fleece - Perforated Rg 1510 (M9)</h3>
+            <p class="product-description">Tấm Lay‑In kiểu Tegular, có len tiêu âm và lỗ đục khoảng 10%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Thép</span>
+              <span class="feature-tag">Tegular</span>
+              <span class="feature-tag">Đục lỗ 10%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-type="clip-in" data-material="aluminum" data-acoustic="perforated" data-style="standard">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong-Bioguard-Acoustic_IN?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Clip-In Aluminium M9" class="w-full h-full object-cover">
+            <div class="product-badge">M9</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Clip‑In Aluminium with acoustic fleece - Perforated Rd 1510 (M9)</h3>
+            <p class="product-description">Loại tấm Clip‑In nhôm, có len âm và lỗ chiếm ~10%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Clip-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">Đục lỗ 10%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 9 -->
+        <div class="product-card" data-type="clip-in" data-material="aluminum" data-acoustic="perforated" data-style="standard">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_Dune-2?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Clip-In Aluminium M2" class="w-full h-full object-cover">
+            <div class="product-badge">M2</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Clip‑In Aluminium with acoustic fleece - Perforated Rd 1519 (M2)</h3>
+            <p class="product-description">Tấm Clip‑In nhôm, len tiêu âm và đục lỗ khoảng 19%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Clip-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">Đục lỗ 19%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 10 -->
+        <div class="product-card" data-type="lay-in" data-material="aluminum" data-acoustic="perforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_ANF-2?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Armstrong METALWORKS Lay-In MicroLook Aluminium M9" class="w-full h-full object-cover">
+            <div class="product-badge">M9</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 Aluminium with acoustic fleece - Perforated Rg 1510 (M9)</h3>
+            <p class="product-description">Tấm MicroLook bằng nhôm, len âm và lỗ ~10%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Đục lỗ 10%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 11 -->
+        <div class="product-card" data-type="lay-in" data-material="aluminum" data-acoustic="perforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong-Bioguard-Acoustic_IN?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Lay-In MicroLook Aluminium" class="w-full h-full object-cover">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 Aluminium with acoustic fleece - Perforated Rg 2516</h3>
+            <p class="product-description">MicroLook nhôm, len và lỗ ~25%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Đục lỗ 25%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 12 -->
+        <div class="product-card" data-type="lay-in" data-material="aluminum" data-acoustic="unperforated" data-style="microlook">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_Dune-2?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS Lay-In MicroLook Aluminium" class="w-full h-full object-cover">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In MicroLook 8 Aluminium - Unperforated</h3>
+            <p class="product-description">Lay‑In MicroLook nhôm phẳng, không lỗ, dễ tháo lắp.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">MicroLook</span>
+              <span class="feature-tag">Không đục lỗ</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 13 -->
+        <div class="product-card" data-type="lay-in" data-material="aluminum" data-acoustic="perforated" data-style="tegular">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong_ANF-2?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Armstrong METALWORKS Lay-In Tegular Aluminium M9" class="w-full h-full object-cover">
+            <div class="product-badge">M9</div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ Lay‑In Tegular 8 Aluminium with acoustic fleece - Perforated Rg 1510 (M9)</h3>
+            <p class="product-description">Tấm Tegular nhôm len âm, có lỗ ~10%.</p>
+            <div class="product-features">
+              <span class="feature-tag">Lay-In</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">Tegular</span>
+              <span class="feature-tag">Đục lỗ 10%</span>
+              <span class="feature-tag">Len tiêu âm</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 14 -->
+        <div class="product-card" data-type="mesh" data-material="aluminum" data-acoustic="perforated" data-style="standard">
+          <div class="product-image">
+            <img src="https://s7g10.scene7.com/is/image/knauf/RS_Armstrong-Bioguard-Acoustic_IN?fit=wrap&fmt=webp&wid=514" alt="Armstrong METALWORKS MESH Hexagon" class="w-full h-full object-cover">
+          </div>
+          <div class="product-info">
+            <h3 class="product-title">Armstrong METALWORKS™ MESH Hexagon 1</h3>
+            <p class="product-description">Thanh lam nhôm dạng lưới (MESH Hexagon), mang tính thẩm mỹ cao, ứng dụng trong thiết kế hiện đại.</p>
+            <div class="product-features">
+              <span class="feature-tag">MESH</span>
+              <span class="feature-tag">Nhôm</span>
+              <span class="feature-tag">Hexagon</span>
+              <span class="feature-tag">Thẩm mỹ cao</span>
+            </div>
+            <div class="product-actions">
+              <button class="btn-contact">
+                <i class="fas fa-phone mr-2"></i>Liên hệ báo giá
+              </button>
+              <button class="btn-favorite">
+                <i class="fas fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mb-3" loading="lazy">
+          <p class="opacity-90">Công Ty TNHH Vật Tư Nội Thất Trường Thọ</p>
+          
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">KHO HÀNG</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Hạ Long: Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Cẩm Phả: Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-[var(--knauf-orange)]"></i>
+              truongthocompany2020@gmail.com
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md" aria-label="Đăng ký">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm">
+        <p>© 2020 Công Ty TNHH Vật Tư Nội Thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" aria-label="Lên đầu trang">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <script>
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+
+    // Filter functionality
+    let activeFilters = {
+      type: 'all',
+      material: 'all',
+      acoustic: 'all',
+      style: 'all'
+    };
+
+    // Filter option click handlers
+    document.querySelectorAll('.filter-option').forEach(option => {
+      option.addEventListener('click', function() {
+        const filterType = this.dataset.filter;
+        const filterValue = this.dataset.value;
+        
+        // Remove active class from siblings
+        this.parentNode.querySelectorAll('.filter-option').forEach(sibling => {
+          sibling.classList.remove('active');
+        });
+        
+        // Add active class to clicked option
+        this.classList.add('active');
+        
+        // Update active filters
+        activeFilters[filterType] = filterValue;
+      });
+    });
+
+    // Apply filters
+    function applyFilters() {
+      const productCards = document.querySelectorAll('.product-card');
+      let visibleCount = 0;
+
+      productCards.forEach(card => {
+        let shouldShow = true;
+
+        // Check each filter
+        Object.keys(activeFilters).forEach(filterType => {
+          const filterValue = activeFilters[filterType];
+          if (filterValue !== 'all') {
+            const cardValue = card.dataset[filterType];
+            if (cardValue !== filterValue) {
+              shouldShow = false;
+            }
+          }
+        });
+
+        if (shouldShow) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      // Update result count
+      document.getElementById('resultCount').textContent = visibleCount;
+    }
+
+    // Clear filters
+    function clearFilters() {
+      activeFilters = {
+        type: 'all',
+        material: 'all',
+        acoustic: 'all',
+        style: 'all'
+      };
+
+      document.querySelectorAll('.filter-option').forEach(option => {
+        option.classList.remove('active');
+        if (option.dataset.value === 'all') {
+          option.classList.add('active');
+        }
+      });
+
+      applyFilters();
+    }
+
+    // Sort functionality
+    function sortProducts() {
+      const sortBy = document.getElementById('sortBy').value;
+      const productGrid = document.getElementById('productGrid');
+      const products = Array.from(productGrid.children);
+
+      products.sort((a, b) => {
+        let aValue, bValue;
+
+        switch (sortBy) {
+          case 'name':
+            aValue = a.querySelector('.product-title').textContent;
+            bValue = b.querySelector('.product-title').textContent;
+            break;
+          case 'type':
+            aValue = a.dataset.type;
+            bValue = b.dataset.type;
+            break;
+          case 'material':
+            aValue = a.dataset.material;
+            bValue = b.dataset.material;
+            break;
+          default:
+            return 0;
+        }
+
+        return aValue.localeCompare(bValue);
+      });
+
+      // Re-append sorted products
+      products.forEach(product => productGrid.appendChild(product));
+    }
+
+    // Event listeners
+    document.getElementById('applyFilters').addEventListener('click', applyFilters);
+    document.getElementById('clearFilters').addEventListener('click', clearFilters);
+    document.getElementById('sortBy').addEventListener('change', sortProducts);
+
+    // Contact button handlers
+    document.querySelectorAll('.btn-contact').forEach(btn => {
+      btn.addEventListener('click', function() {
+        window.location.href = 'tel:0901500299';
+      });
+    });
+
+    // Favorite button handlers
+    document.querySelectorAll('.btn-favorite').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.classList.toggle('favorited');
+        const icon = this.querySelector('i');
+        if (this.classList.contains('favorited')) {
+          icon.classList.remove('far');
+          icon.classList.add('fas');
+          this.style.background = 'var(--knauf-orange)';
+          this.style.color = 'white';
+        } else {
+          icon.classList.remove('fas');
+          icon.classList.add('far');
+          this.style.background = 'white';
+          this.style.color = 'var(--knauf-orange)';
+        }
+      });
+    });
+
+    // Scroll animations
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-left, .fade-in-right').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    window.addEventListener('load', animateOnScroll);
+    window.addEventListener('scroll', animateOnScroll);
+    
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    let scrollTimeout;
+    
+    function handleScroll() {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    }
+    
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 50);
+    });
+
+    // Back to top button
+    const backToTopButton = document.querySelector('.back-to-top');
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.knauf-header nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+      });
+    }
+  </script>
+</body>
+</html>

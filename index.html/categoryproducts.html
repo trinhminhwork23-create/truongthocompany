@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh Mục Sản Phẩm | Trường Thọ</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .knauf-header {
+      background-color: var(--knauf-blue);
+      box-shadow: 0 2px 15px rgba(107, 154, 196, 0.15);
+      transition: transform 0.3s ease;
+    }
+    .header-hidden {
+      transform: translateY(-100%);
+    }
+    .header-visible {
+      transform: translateY(0);
+    }
+
+    /* Top menu - màu trắng như trang chủ */
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    /* Hiệu ứng chung */
+    .hover-card {
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1);
+    }
+    .hover-card:hover {
+      transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.02);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    
+    .img-zoom {
+      transition: transform 0.5s ease;
+      overflow: hidden;
+    }
+    .img-zoom img {
+      transition: transform 0.5s ease;
+    }
+    .img-zoom:hover img {
+      transform: scale(1.1);
+    }
+    
+    /* Animation Classes */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
+    
+    /* Hiệu ứng gạch chân tiêu đề */
+    .title-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .title-underline:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 50%;
+      height: 3px;
+      background: var(--knauf-orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.6s ease;
+    }
+    .title-underline.show:after {
+      transform: scaleX(1);
+    }
+    
+    /* Breadcrumb */
+    .breadcrumb {
+      background-color: var(--knauf-cream-light);
+      padding: 15px 0;
+      border-bottom: 1px solid var(--knauf-gray);
+    }
+    
+    /* Danh mục sản phẩm */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .category-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      transform: translateY(50px);
+      opacity: 0;
+      z-index: 2;
+    }
+    
+    .category-card.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    
+    .category-card:hover {
+      transform: translateY(-10px) !important;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+    
+    .category-img {
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: var(--knauf-cream);
+      position: relative;
+    }
+    
+    .category-brands {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+    }
+    
+    .brand-tag {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .category-content {
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .category-count {
+      background: var(--knauf-orange);
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      display: inline-block;
+      margin: 10px 0;
+    }
+    
+    /* Hiệu ứng cho nút */
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+    
+    .knauf-btn-primary {
+      background-color: var(--knauf-blue);
+      color: white;
+      transition: all 0.3s;
+    }
+    .knauf-btn-primary:hover {
+      background-color: var(--knauf-blue-dark);
+      transform: translateY(-2px);
+    }
+    
+    /* Animation cho các section */
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease;
+    }
+    .fade-in-section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .category-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .category-img {
+        height: 180px;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .category-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    /* Hiệu ứng chuyển trang */
+    @keyframes pageTransition {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .page-content {
+      animation: pageTransition 0.8s ease-out;
+    }
+    
+    /* Thương hiệu nổi bật */
+    .brands-section {
+      background: white;
+      padding: 40px 0;
+      border-top: 1px solid var(--knauf-gray);
+      border-bottom: 1px solid var(--knauf-gray);
+    }
+    
+    .brand-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .brand-item {
+      flex: 0 0 calc(20% - 30px);
+      max-width: 180px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: white;
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+    }
+    
+    .brand-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    
+    /* Hiệu ứng cho banner */
+    .floating {
+      animation: floating 3s ease-in-out infinite;
+    }
+    
+    @keyframes floating {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    
+    /* ==================== */
+    /* Nút Zalo động */
+    /* ==================== */
+    .zalo-fixed-btn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background: #128C7E;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 32px;
+      box-shadow: 0 5px 25px rgba(18, 140, 126, 0.4);
+      z-index: 1000;
+      transition: all 0.3s;
+    }
+    
+    /* Hiệu ứng cho nút Zalo */
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+    
+    .zalo-fixed-btn {
+      animation: zaloJump 2s infinite ease-in-out;
+    }
+    
+    .zalo-fixed-btn:hover {
+      animation: none;
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 10px 30px rgba(18, 140, 126, 0.6);
+    }
+    
+    /* ==================== */
+    /* Nút Back to Top */
+    /* ==================== */
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--knauf-blue);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 20px;
+      box-shadow: 0 5px 20px rgba(30, 58, 138, 0.3);
+      z-index: 1000;
+      transition: all 0.3s;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+    }
+    
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    
+    .back-to-top:hover {
+      background: var(--knauf-blue-dark);
+      transform: translateY(-5px) !important;
+    }
+  </style>
+</head>
+<body>
+<!-- Top Menu - Màu trắng (Đã cập nhật đồng bộ) -->
+<div class="top-menu">
+  <div class="container mx-auto px-4 flex justify-between items-center">
+    <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+    <div class="flex items-center space-x-4">
+      <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-colors duration-200">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-colors duration-200">
+        <i class="fab fa-tiktok"></i>
+      </a>
+      <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-colors duration-200">
+        <i class="fab fa-zalo"></i>
+      </a>
+      <div class="search-box flex items-center border border-gray-300 rounded-full px-3 py-1 transition-all duration-200 focus-within:border-[var(--knauf-blue)] focus-within:ring-1 focus-within:ring-[var(--knauf-blue)]">
+        <input type="text" placeholder="Tìm kiếm..." class="bg-transparent border-none outline-none w-32 text-sm">
+        <button class="text-gray-500 hover:text-[var(--knauf-blue)]">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Main Header - Đã cập nhật đồng bộ -->
+<header class="knauf-header text-white sticky top-0 z-40 header-visible">
+  <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+    <!-- Logo và nút menu mobile -->
+    <div class="flex items-center justify-between w-full md:w-auto">
+      <div class="flex items-center mb-4 md:mb-0">
+        <img src="logo.png" alt="Trường Thọ" class="h-10">
+        <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+      </div>
+      <button class="mobile-menu-btn md:hidden text-white text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    
+    <!-- Menu chính -->
+    <nav class="hidden md:flex flex-wrap items-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+      <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+      
+      <div class="relative group">
+        <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center bg-white/20">
+          Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+        </a>
+        <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 bg-white hidden group-hover:block z-10">
+          <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Tấm thạch cao</a>
+          <a href="xuong(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Xương trần/vách</a>
+          <a href="san(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Sàn gỗ, nhựa</a>
+          <a href="nhua(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Nhựa các loại</a>
+          <a href="nhom(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Nhôm các loại</a>
+          <a href="phukien(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Phụ kiện</a>
+          <a href="tambetong(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Tấm chịu nước bê tông</a>
+          <a href="gomdf(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Gỗ MDF, ván phủ film</a>
+        </div>
+      </div>
+      
+      <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+      <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+      <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+      <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+    </nav>
+    
+    <!-- Nút liên hệ -->
+    <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+  </div>
+
+  <!-- Mobile Menu (ẩn trên desktop) -->
+  <div class="mobile-menu md:hidden hidden bg-[var(--knauf-blue)] w-full px-4 py-2">
+    <a href="index.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Trang chủ</a>
+    <a href="categoryproducts.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Sản phẩm</a>
+    <a href="duan.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Dự án</a>
+    <a href="baogia.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Báo giá</a>
+    <a href="vechungtoi.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Về chúng tôi</a>
+    <a href="lienhe.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Liên hệ</a>
+  </div>
+</header>
+  <!-- Breadcrumb -->
+  <div class="breadcrumb fade-in-section">
+    <div class="container mx-auto px-6">
+      <nav class="flex" aria-label="Breadcrumb">
+        <ol class="inline-flex items-center space-x-1 md:space-x-3">
+          <li class="inline-flex items-center">
+            <a href="index.html" class="inline-flex items-center text-sm font-medium text-gray-700 hover:text-[var(--knauf-blue)]">
+              <i class="fas fa-home mr-2"></i>
+              Trang chủ
+            </a>
+          </li>
+          <li aria-current="page">
+            <div class="flex items-center">
+              <i class="fas fa-chevron-right text-gray-400 mx-2"></i>
+              <span class="ml-1 text-sm font-medium text-[var(--knauf-blue)] md:ml-2">Danh mục sản phẩm</span>
+            </div>
+          </li>
+        </ol>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <div class="page-content">
+   
+    <!-- Danh mục sản phẩm -->
+    <section class="py-16 bg-[var(--knauf-cream-light)] fade-in-section">
+      <div class="container mx-auto px-6">
+        <div class="text-center mb-16 fade-in-up">
+          <h1 class="text-4xl font-bold mb-3 text-[var(--knauf-text)]">DANH MỤC <span class="text-[var(--knauf-blue)] title-underline">SẢN PHẨM</span></h1>
+          <div class="w-24 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+          <p class="mt-6 text-[var(--knauf-text-light)] max-w-3xl mx-auto">
+            Khám phá các sản phẩm vật liệu nội thất chất lượng cao cho mọi công trình tại Quảng Ninh
+          </p>
+        </div>
+        
+        <div class="category-grid">
+          <!-- Danh mục 1: Tấm thạch cao -->
+          <div class="category-card hover-card fade-in-up delay-1">
+            <div class="category-img img-zoom">
+              <img src="https://s7g10.scene7.com/is/image/knauf/Knauf_UltraMoist_9-0mm?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Tấm thạch cao" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">VĨNH TƯỜNG</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Tấm Thạch Cao</h3>
+              <div class="category-count">42 sản phẩm</div>
+              <p class="text-gray-600">Giải pháp hoàn thiện trần và tường hiện đại</p>
+              
+              <a href="tamthachcao(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 2: Xương trần vách chìm thả -->
+          <div class="category-card hover-card fade-in-up delay-2">
+            <div class="category-img img-zoom">
+              <img src="https://s7g10.scene7.com/is/image/knauf/Xtra%20V_Thanh%20Chinh?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Xương trần vách chìm thả" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">DAIICHI</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Xương Trần Vách Chìm Thả</h3>
+              <div class="category-count">28 sản phẩm</div>
+              <p class="text-gray-600">Hệ thống khung xương chắc chắn, dễ thi công</p>
+              
+              <a href="xuong(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 3: Nhôm các loại -->
+          <div class="category-card hover-card fade-in-up delay-3">
+            <div class="category-img img-zoom">
+              <img src="https://s7g10.scene7.com/is/image/knauf/CU_Armstrong-ANF_render?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Nhôm các loại" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">DAIICHI</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Nhôm Các Loại</h3>
+              <div class="category-count">35 sản phẩm</div>
+              <p class="text-gray-600">Tấm nhôm, tấm alumin chất lượng cao</p>
+              
+              <a href="nhom(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 4: Các loại nhựa -->
+          <div class="category-card hover-card fade-in-up delay-4">
+            <div class="category-img img-zoom">
+              <img src="https://vansannhua.com/wp-content/uploads/2023/04/tam-nhua-op-tuong-quan-hai-ba-trung-1.jpg" alt="Các loại nhựa" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">VĨNH TƯỜNG</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Các Loại Nhựa</h3>
+              <div class="category-count">24 sản phẩm</div>
+              <p class="text-gray-600">Lam hộp song, tấm ốp hiên, tấm vách ngăn</p>
+              
+              <a href="nhua(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 5: Phụ kiện -->
+          <div class="category-card hover-card fade-in-up delay-1">
+            <div class="category-img img-zoom">
+              <img src="https://s7g10.scene7.com/is/image/knauf/TH10959-copy?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Phụ kiện" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">DAIICHI</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Phụ Kiện</h3>
+              <div class="category-count">19 sản phẩm</div>
+              <p class="text-gray-600">Bột bả, bột chít, bông keo xốp, phào chỉ, cửa thăm trần</p>
+              
+              <a href="phukien(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 6: Tấm chịu nước bê tông -->
+          <div class="category-card hover-card fade-in-up delay-2">
+            <div class="category-img img-zoom">
+              <img src="https://s7g10.scene7.com/is/image/knauf/csm_ACB_Outdoor_Front?fit=wrap&fmt=webp&hei=800&wid=1264" alt="Tấm chịu nước bê tông" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">KNAUF</div>
+                <div class="brand-tag">VĨNH TƯỜNG</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Tấm Chịu Nước Bê Tông</h3>
+              <div class="category-count">31 sản phẩm</div>
+              <p class="text-gray-600">Chống ẩm tuyệt đối, độ bền cao</p>
+              
+              <a href="tambetong(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 7: Các loại sàn -->
+          <div class="category-card hover-card fade-in-up delay-3">
+            <div class="category-img img-zoom">
+              <img src="https://sangogiatot.com/wp-content/uploads/2023/08/MW-6105.jpg" alt="Các loại sàn" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">DAIICHI</div>
+                <div class="brand-tag">VĨNH TƯỜNG</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Các Loại Sàn</h3>
+              <div class="category-count">56 sản phẩm</div>
+              <p class="text-gray-600">Sàn gỗ, sàn nhựa cao cấp</p>
+              
+              <a href="san(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Danh mục 8: Gỗ MDF, ván phủ film -->
+          <div class="category-card hover-card fade-in-up delay-4">
+            <div class="category-img img-zoom">
+              <img src="https://tecwood.com.vn/news/tam-van-mdf.jpg" alt="Gỗ MDF, ván phủ film" class="w-full h-full object-cover">
+              <div class="category-brands">
+                <div class="brand-tag">DAIICHI</div>
+                <div class="brand-tag">VĨNH TƯỜNG</div>
+              </div>
+            </div>
+            <div class="category-content">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)] mb-2">Gỗ MDF, Ván Phủ Film</h3>
+              <div class="category-count">22 sản phẩm</div>
+              <p class="text-gray-600">Chất lượng cao, đa dạng ứng dụng</p>
+              
+              <a href="gomdf(nhom).html" class="knauf-btn-primary mt-2 px-6 py-2 rounded-full font-bold inline-block btn-hover-effect">
+                Xem sản phẩm <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner giới thiệu - Giao hàng miền Bắc -->
+    <section class="py-16 bg-gradient-to-r from-[var(--knauf-blue)] to-[var(--knauf-blue-dark)] text-white fade-in-section">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold mb-6">ĐỐI TÁC CHÍNH THỨC KNAUF TẠI QUẢNG NINH</h2>
+        <p class="text-xl max-w-3xl mx-auto mb-8 opacity-90">
+          Với hơn 3 năm kinh nghiệm, Trường Thọ tự hào mang đến giải pháp vật liệu xây dựng chất lượng với giá thành hợp lý
+        </p>
+        
+        <div class="flex flex-wrap justify-center gap-6 max-w-4xl mx-auto">
+          <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm hover-card floating">
+            <i class="fas fa-map-marker-alt text-4xl mb-4 text-[var(--knauf-orange)]"></i>
+            <h3 class="text-xl font-bold mb-2">Giao Hàng Toàn Miền Bắc</h3>
+            <p>Vận chuyển nhanh chóng, đúng hẹn</p>
+          </div>
+          <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm hover-card floating" style="animation-delay: 0.5s;">
+            <i class="fas fa-medal text-4xl mb-4 text-[var(--knauf-orange)]"></i>
+            <h3 class="text-xl font-bold mb-2">Cam Kết Chính Hãng</h3>
+            <p>KNAUF, Vĩnh Tường, Daiichi chính hãng</p>
+          </div>
+          <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm hover-card floating" style="animation-delay: 1s;">
+            <i class="fas fa-headset text-4xl mb-4 text-[var(--knauf-orange)]"></i>
+            <h3 class="text-xl font-bold mb-2">Hỗ Trợ 24/7</h3>
+            <p>Tư vấn kỹ thuật và báo giá nhanh</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer - Giữ nguyên tên công ty -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12 fade-in-section">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <!-- Cột 1 -->
+        <div class="fade-in-left">
+          <img src="logo.png" alt="Công ty TNHH Vật tư nội thất Trường Thọ" class="h-24 mx-auto md:mx-0 mb-3"loading="lazy">
+          <p class="opacity-90 text-center md:text-left text-lg font-medium">
+            Công ty TNHH Vật tư nội thất Trường Thọ
+          </p>
+          <div class="flex space-x-4 mt-6 justify-center md:justify-start">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition">
+              <i class="fab fa-zalo"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Cột 2 -->
+        <div class="fade-in-up delay-1">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Số 1 đường Thắng Lợi, P. Cẩm Phả, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-warehouse mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Ô 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, P. Cao Xanh, Hạ Long</span>
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+          </address>
+        </div>
+        
+        <!-- Cột 3 -->
+        <div class="fade-in-up delay-2">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">DANH MỤC</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:underline">Trang chủ</a></li>
+            <li><a href="categoryproducts.html" class="hover:underline">Sản phẩm</a></li>
+            <li><a href="#" class="hover:underline">Dự án</a></li>
+            <li><a href="#" class="hover:underline">Báo giá</a></li>
+            <li><a href="#" class="hover:underline">Về chúng tôi</a></li>
+          </ul>
+        </div>
+        
+        <!-- Cột 4 -->
+        <div class="fade-in-right delay-3">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm fade-in">
+        <p>© 2020 Công ty TNHH Vật tư nội thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Nút Back to Top -->
+  <a href="#" id="backToTop" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <script>
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+    // Scroll animations with Intersection Observer
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .fade-in-section, .title-underline, .category-card').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    window.addEventListener('load', animateOnScroll);
+    window.addEventListener('scroll', animateOnScroll);
+    
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    });
+
+    // Add hover effect to all buttons with btn-hover-effect class
+    document.querySelectorAll('.btn-hover-effect').forEach(button => {
+      button.addEventListener('mouseenter', function() {
+        this.querySelector('i')?.classList.add('fa-bounce');
+      });
+      
+      button.addEventListener('mouseleave', function() {
+        this.querySelector('i')?.classList.remove('fa-bounce');
+      });
+    });
+    
+    // Page transition effect
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelector('.page-content').style.opacity = 1;
+    });
+    
+    // Back to top button functionality
+    const backToTopButton = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+</body>
+</html>

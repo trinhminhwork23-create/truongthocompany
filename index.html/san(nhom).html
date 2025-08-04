@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Các Loại Sàn | Trường Thọ Quảng Ninh</title>
+  <meta name="description" content="Sàn nhựa, sàn gỗ công nghiệp, sàn SPC chính hãng tại Quảng Ninh. Đa dạng mẫu mã, chất lượng cao, giá tốt nhất.">
+  <meta name="keywords" content="sàn nhựa, sàn gỗ, sàn spc, sàn công nghiệp, sàn vinyl">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+    }
+
+    .knauf-header {
+      background-color: var(--knauf-blue);
+      box-shadow: 0 2px 15px rgba(107, 154, 196, 0.15);
+      backdrop-filter: blur(10px);
+    }
+
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .knauf-btn-primary {
+      background-color: var(--knauf-blue);
+      color: white;
+      transition: all 0.3s;
+    }
+    .knauf-btn-primary:hover {
+      background-color: var(--knauf-blue-dark);
+      transform: translateY(-2px);
+    }
+
+    .knauf-btn-secondary {
+      background-color: var(--knauf-orange);
+      color: var(--knauf-text);
+    }
+
+    .knauf-badge {
+      background-color: var(--knauf-orange);
+      color: white;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+    
+    .product-card:hover .product-img {
+      background: linear-gradient(135deg, var(--knauf-cream), var(--knauf-gray));
+    }
+
+    .product-img {
+      height: 200px;
+      background: var(--knauf-cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .breadcrumb {
+      background: white;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .breadcrumb a {
+      color: var(--knauf-blue);
+      text-decoration: none;
+    }
+
+    .filter-section {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+
+    .zalo-fixed-btn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 60px;
+      height: 60px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+      z-index: 1000;
+      animation: zaloJump 2s infinite ease-in-out;
+      overflow: hidden;
+    }
+    
+    .zalo-fixed-btn img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    .back-to-top {
+      position: fixed;
+      bottom: 100px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      background: var(--knauf-blue);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 20px;
+      box-shadow: 0 5px 20px rgba(30, 58, 138, 0.3);
+      z-index: 1000;
+      transition: all 0.3s;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+    }
+    
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    
+    .back-to-top:hover {
+      background: var(--knauf-blue-dark);
+      transform: translateY(-5px) !important;
+    }
+
+    /* Animation Classes */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-left.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-right.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+    }
+    
+    .scale-in {
+      transform: scale(0.95);
+      opacity: 0;
+      transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .scale-in.show {
+      transform: scale(1);
+      opacity: 1;
+    }
+    
+    .title-underline {
+      position: relative;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s ease;
+    }
+    .title-underline.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .title-underline.show::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: var(--knauf-orange);
+      animation: underlineExpand 0.8s ease forwards;
+    }
+    
+    @keyframes underlineExpand {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    
+    /* Delay classes */
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
+    
+    /* Header scroll animations */
+    .header-visible {
+      transform: translateY(0);
+      transition: transform 0.3s ease;
+    }
+    .header-hidden {
+      transform: translateY(-100%);
+      transition: transform 0.3s ease;
+    }
+
+    /* Mobile menu */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .knauf-header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .knauf-header nav.active {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 0 10px;
+      }
+      .back-to-top {
+        bottom: 80px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+      }
+      .zalo-fixed-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+        right: 20px;
+      }
+      .filter-section {
+        padding: 15px;
+      }
+      .filter-section .flex {
+        flex-direction: column;
+        gap: 10px;
+      }
+      .filter-section select {
+        width: 100%;
+      }
+      h1 {
+        font-size: 2rem !important;
+      }
+      h2 {
+        font-size: 1.8rem !important;
+      }
+      .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .product-card {
+        margin: 0 5px;
+      }
+      .knauf-header .container {
+        padding: 0 15px;
+      }
+      .top-menu .container {
+        padding: 0 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-zalo"></i></a>
+        <div class="search-box flex items-center border border-gray-300 rounded-full px-3 py-1 transition-all duration-200 focus-within:border-[var(--knauf-blue)] focus-within:ring-1 focus-within:ring-[var(--knauf-blue)] focus-within:shadow-md">
+          <input type="text" placeholder="Tìm kiếm..." class="bg-transparent border-none outline-none w-32 text-sm">
+          <button class="text-gray-500 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden text-white text-2xl">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <nav class="hidden md:flex flex-wrap items-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <button class="px-3 py-1 rounded hover:bg-white/10 flex items-center bg-white/20">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </button>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 bg-white hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Xương trần/vách</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Nhôm các loại</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Các loại nhựa</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Tấm chịu nước bê tông</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100 bg-[var(--knauf-orange)] text-white">Các loại sàn</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-gray-800 hover:bg-gray-100">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu md:hidden hidden bg-[var(--knauf-blue)] w-full px-4 py-2">
+      <a href="index.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Trang chủ</a>
+      <a href="categoryproducts.html" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Sản phẩm</a>
+      <a href="#" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Dự án</a>
+      <a href="#" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Báo giá</a>
+      <a href="#" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Về chúng tôi</a>
+      <a href="#" class="block py-2 text-white hover:bg-white/10 px-3 rounded">Liên hệ</a>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="container mx-auto px-4">
+      <nav class="text-sm">
+        <a href="index.html">Trang chủ</a>
+        <span class="mx-2">/</span>
+        <a href="categoryproducts.html">Sản phẩm</a>
+        <span class="mx-2">/</span>
+        <span class="text-gray-600">Các Loại Sàn</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <section class="py-16 bg-[var(--knauf-cream-light)]">
+    <div class="container mx-auto px-6">
+      <!-- Header -->
+      <div class="text-center mb-12 fade-in-up">
+        <h1 class="text-4xl font-bold mb-3 text-[var(--knauf-text)]">Danh Mục <span class="text-[var(--knauf-blue)] title-underline">Các Loại Sàn</span></h1>
+        <div class="w-24 h-1 bg-[var(--knauf-orange)] mx-auto mb-4"></div>
+        <p class="text-[var(--knauf-text-light)] max-w-2xl mx-auto">Sàn nhựa, sàn gỗ công nghiệp, sàn SPC chất lượng cao. Đa dạng mẫu mã, chống nước, chống trầy xước, dễ lắp đặt.</p>
+      </div>
+
+      <!-- Filter Section -->
+      <div class="filter-section fade-in-up delay-1">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex flex-col md:flex-row items-start md:items-center gap-4 w-full md:w-auto">
+            <span class="font-medium whitespace-nowrap">Lọc theo:</span>
+            <div class="flex flex-col md:flex-row gap-2 w-full md:w-auto">
+              <select id="typeFilter" class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)] transition-all duration-200">
+                <option value="all">Tất cả loại</option>
+                <option value="nhua">Sàn nhựa</option>
+                <option value="go">Sàn gỗ</option>
+                <option value="spc">Sàn SPC</option>
+                <option value="vinyl">Sàn vinyl</option>
+              </select>
+              <select id="brandFilter" class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)] transition-all duration-200">
+                <option value="all">Tất cả thương hiệu</option>
+                <option value="INOVAR">INOVAR</option>
+                <option value="GALAXY">GALAXY</option>
+                <option value="KRONOSWISS">KRONOSWISS</option>
+              </select>
+              <select id="sortFilter" class="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)] transition-all duration-200">
+                <option value="default">Sắp xếp theo giá</option>
+                <option value="asc">Giá tăng dần</option>
+                <option value="desc">Giá giảm dần</option>
+              </select>
+            </div>
+          </div>
+          <div class="text-gray-600 text-sm md:text-base product-count">
+            Hiển thị <strong>6</strong> trên <strong>30</strong> sản phẩm
+          </div>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="product-grid">
+
+
+        <!-- Sàn Gỗ Mikado MW4003 -->
+        <div class="product-card fade-in-up delay-2">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" class="w-full h-40 object-cover rounded-lg mb-2" alt="Sàn Gỗ Mikado MW4003">
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4003.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4003
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn gỗ công nghiệp Mikado MW4003</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4003.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW4005 -->
+        <div class="product-card fade-in-up delay-3">
+          <div class="product-img">
+            <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" class="w-full h-full object-cover" alt="Sàn Gỗ Mikado MW4005">
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4005.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4005
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn gỗ công nghiệp Mikado MW4005</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4005.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW4007 -->
+        <div class="product-card fade-in-up delay-4">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" class="w-full h-40 object-cover rounded-lg mb-2" alt="Sàn Gỗ Mikado MW4007">
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4007.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4007
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn gỗ công nghiệp Mikado MW4007</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4007.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW4103 -->
+        <div class="product-card fade-in-up delay-5">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" class="w-full h-40 object-cover rounded-lg mb-2" alt="Sàn Gỗ Mikado MW4103">
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4103.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4103
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn gỗ công nghiệp Mikado MW4103</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4103.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW6001 -->
+        <div class="product-card fade-in-up delay-6">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" class="w-full h-40 object-cover rounded-lg mb-2" alt="Sàn Gỗ Mikado MW6001">
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw6001.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW6001
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn gỗ công nghiệp Mikado MW6001</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw6001.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Sàn Gỗ Mikado MW4003 -->
+        <div class="product-card fade-in-up delay-2">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7_GQHhH3xJyVQZKzGfpLj8vNwWuBz4SqN8g&s" class="w-full h-40 object-cover rounded-lg mb-2" alt="Sàn Gỗ Mikado MW4003">
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4003.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4003
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ hiện đại</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4003.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW4005 -->
+        <div class="product-card fade-in-up delay-3">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4005.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4005
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ sang trọng</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4005.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card fade-in-up delay-4">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-gray-400 mb-2">💎</div>
+              <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #6f42c1;">
+              INOVAR
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">Sàn Vinyl Inovar 2mm</h3>
+            <p class="text-sm text-gray-600 mb-3">Kích thước: 152x914mm. Mỏng nhẹ, dễ thi công. Phù hợp cải tạo.</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">185.000đ/m²</div>
+            <div class="flex gap-2">
+              <button class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart mr-2"></i> Đặt hàng
+              </button>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card fade-in-up delay-5">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-gray-400 mb-2">🌟</div>
+              <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #e83e8c;">
+              GALAXY
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">Sàn SPC Galaxy 6mm</h3>
+            <p class="text-sm text-gray-600 mb-3">Kích thước: 178x1220mm. Độ dày lớn, chịu lực cao. Phù hợp thương mại.</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">425.000đ/m²</div>
+            <div class="flex gap-2">
+              <button class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart mr-2"></i> Đặt hàng
+              </button>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card fade-in-up delay-1">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-gray-400 mb-2">🌲</div>
+              <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #fd7e14;">
+              KRONOSWISS
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">Sàn Gỗ Kronoswiss 12mm</h3>
+            <p class="text-sm text-gray-600 mb-3">Kích thước: 192x1380mm. Độ dày lớn, chống ẩm AC5. Bảo hành 25 năm.</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">585.000đ/m²</div>
+            <div class="flex gap-2">
+              <button class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart mr-2"></i> Đặt hàng
+              </button>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-eye"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sản phẩm Sàn Mikado (tiếp) -->
+      <div class="product-grid mt-12">
+        <!-- Sàn Gỗ Mikado MW4007 -->
+        <div class="product-card fade-in-up delay-1">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4007.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4007
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ tự nhiên sang trọng</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4007.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW4103 -->
+        <div class="product-card fade-in-up delay-2">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw4103.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW4103
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Thiết kế hiện đại</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw4103.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW6001 -->
+        <div class="product-card fade-in-up delay-3">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw6001.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW6001
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ sồi Châu Âu</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw6001.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW6004 -->
+        <div class="product-card fade-in-up delay-4">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw6004.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW6004
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ đẹp tự nhiên</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw6004.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW6005 -->
+        <div class="product-card fade-in-up delay-5">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw6005.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW6005
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Màu gỗ đậm sang trọng</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw6005.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Gỗ Mikado MW6006 -->
+        <div class="product-card fade-in-up delay-6">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-blue-500 mb-2">🌲</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Gỗ Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #2563eb;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-go-mikado-mw6006.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Gỗ Mikado MW6006 - Xám Khói Vintage
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Siêu chịu nước 12mm - Vân gỗ cháy nhẹ vintage</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-go-mikado-mw6006.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Nhựa Mikado MP6004 -->
+        <div class="product-card fade-in-up delay-7">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-green-500 mb-2">🏡</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Nhựa Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #10b981;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-nhua-mikado-mp6004.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Nhựa Mikado MP6004
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn nhựa cao cấp - Chống nước tuyệt đối</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-nhua-mikado-mp6004.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Nhựa Mikado MP6005 -->
+        <div class="product-card fade-in-up delay-8">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-green-500 mb-2">🏡</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Nhựa Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #10b981;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-nhua-mikado-mp6005.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Nhựa Mikado MP6005
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn nhựa cao cấp - Thiết kế hiện đại</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-nhua-mikado-mp6005.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sàn Nhựa Mikado MP6010 -->
+        <div class="product-card fade-in-up delay-9">
+          <div class="product-img">
+            <div class="text-center p-4">
+              <div class="text-6xl text-green-500 mb-2">🏡</div>
+              <div class="text-sm text-gray-600">
+                <span>Sàn Nhựa Mikado Chất Lượng Cao</span>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <div class="knauf-badge inline-block px-2 py-1 rounded-full text-xs font-bold mb-2" style="background: #10b981;">
+              MIKADO
+            </div>
+            <h3 class="text-lg font-bold mb-2 text-[var(--knauf-text)]">
+              <a href="san-nhua-mikado-mp6010.html" class="hover:text-[var(--knauf-blue)] transition-colors">
+                Sàn Nhựa Mikado MP6010
+              </a>
+            </h3>
+            <p class="text-sm text-gray-600 mb-3">Sàn nhựa cao cấp - Màu sắc đẹp mắt</p>
+            <div class="text-2xl font-bold text-[var(--knauf-blue)] mb-4">Liên hệ</div>
+            <div class="flex gap-2">
+              <a href="san-nhua-mikado-mp6010.html" class="knauf-btn-primary flex-1 px-4 py-2 rounded-full font-bold btn-hover-effect text-center">
+                <i class="fas fa-eye mr-2"></i> Xem chi tiết
+              </a>
+              <button class="knauf-btn-secondary px-4 py-2 rounded-full font-bold btn-hover-effect">
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="flex justify-center mt-12 fade-in-up">
+        <nav class="pagination-nav flex items-center gap-2 flex-wrap">
+          <!-- Pagination buttons will be generated by JavaScript -->
+        </nav>
+      </div>
+
+      <!-- So sánh sản phẩm -->
+      <div class="mt-16 bg-white p-8 rounded-lg shadow-md fade-in-up">
+        <h2 class="text-3xl font-bold text-center mb-8 text-[var(--knauf-text)]">SO SÁNH <span class="text-[var(--knauf-blue)] title-underline">CÁC LOẠI SÀN</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="fade-in-left delay-1">
+            <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">Sàn Nhựa/Vinyl</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Chống nước 100%</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Dễ lắp đặt, tháo dỡ</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Giá thành hợp lý</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Đa dạng màu sắc</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Bảo trì đơn giản</li>
+            </ul>
+          </div>
+          <div class="fade-in-up delay-2">
+            <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">Sàn SPC</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Lõi SPC chống ẩm</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Chịu lực cao</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Chống trầy xước</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Ổn định kích thước</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Thân thiện môi trường</li>
+            </ul>
+          </div>
+          <div class="fade-in-right delay-3">
+            <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">Sàn Gỗ Công Nghiệp</h3>
+            <ul class="space-y-2 text-gray-600">
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Vẻ đẹp tự nhiên</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Cách âm, cách nhiệt</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Độ bền cao</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Tăng giá trị ngôi nhà</li>
+              <li><i class="fas fa-check text-green-500 mr-2"></i>Bảo hành dài hạn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ứng dụng -->
+      <div class="mt-16 bg-gradient-to-r from-[var(--knauf-blue)] to-[var(--knauf-blue-dark)] p-8 rounded-lg shadow-md text-white fade-in-up">
+        <h2 class="text-3xl font-bold text-center mb-8">ỨNG DỤNG <span class="text-[var(--knauf-orange)] title-underline">SÀN</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+          <div class="text-center fade-in-up delay-1">
+            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-home text-3xl"></i>
+            </div>
+            <h3 class="font-bold mb-2">Nhà Ở</h3>
+            <p class="text-sm opacity-90">Phòng khách, phòng ngủ, bếp</p>
+          </div>
+          <div class="text-center fade-in-up delay-2">
+            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-building text-3xl"></i>
+            </div>
+            <h3 class="font-bold mb-2">Văn Phòng</h3>
+            <p class="text-sm opacity-90">Không gian làm việc hiện đại</p>
+          </div>
+          <div class="text-center fade-in-up delay-3">
+            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-store text-3xl"></i>
+            </div>
+            <h3 class="font-bold mb-2">Thương Mại</h3>
+            <p class="text-sm opacity-90">Showroom, cửa hàng, khách sạn</p>
+          </div>
+          <div class="text-center fade-in-up delay-4">
+            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-hospital text-3xl"></i>
+            </div>
+            <h3 class="font-bold mb-2">Công Cộng</h3>
+            <p class="text-sm opacity-90">Bệnh viện, trường học, gym</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lý do nên mua hàng -->
+      <div class="mt-16 bg-white p-8 rounded-lg shadow-md fade-in-up">
+        <h2 class="text-3xl font-bold text-center mb-8 text-[var(--knauf-text)]">TẠI SAO CHỌN <span class="text-[var(--knauf-blue)] title-underline">TRƯỜNG THỌ</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="text-center fade-in-up delay-1">
+            <div class="w-16 h-16 bg-[var(--knauf-blue)] rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-certificate text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-[var(--knauf-blue)]">Hàng Chính Hãng 100%</h3>
+            <p class="text-gray-600">Cam kết cung cấp sàn chính hãng từ Inovar, Galaxy, Kronoswiss. Có đầy đủ tem nhãn, giấy tờ chứng nhận chất lượng.</p>
+          </div>
+          <div class="text-center fade-in-up delay-2">
+            <div class="w-16 h-16 bg-[var(--knauf-orange)] rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-award text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-[var(--knauf-blue)]">Chất Lượng Bền Đẹp</h3>
+            <p class="text-gray-600">Sản phẩm có độ bền cao, chống nước, chống trầy xước. Màu sắc đa dạng, vân gỗ tự nhiên, dễ vệ sinh.</p>
+          </div>
+          <div class="text-center fade-in-up delay-3">
+            <div class="w-16 h-16 bg-[var(--knauf-blue)] rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-shield-alt text-white text-2xl"></i>
+            </div>
+            <h3 class="text-xl font-bold mb-3 text-[var(--knauf-blue)]">Hàng Đẹp Nguyên Vẹn</h3>
+            <p class="text-gray-600">Đóng gói cẩn thận, vận chuyển an toàn. Cam kết hàng hóa nguyên vẹn, không cong vênh khi giao đến tay khách hàng.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mb-3">
+          <p class="opacity-90">Công ty TNHH Vật tư nội thất Trường Thọ</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <p class="mb-2">Kho Hạ Long: 0901 500 299 - 0902 004 388</p>
+          <p>Kho Cẩm Phả: 093 688 4556</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">DANH MỤC</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:underline">Trang chủ</a></li>
+            <li><a href="categoryproducts.html" class="hover:underline">Sản phẩm</a></li>
+            <li><a href="#" class="hover:underline">Dự án</a></li>
+            <li><a href="#" class="hover:underline">Báo giá</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm">
+        <p>© 2020 Công ty TNHH Vật tư nội thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#" id="backToTop" class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <script>
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+    // Scroll animations with Intersection Observer
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .fade-in, .scale-in, .title-underline, .product-card').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    window.addEventListener('load', animateOnScroll);
+    
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    });
+
+    // Add hover effect to all buttons with btn-hover-effect class
+    document.querySelectorAll('.btn-hover-effect').forEach(button => {
+      button.addEventListener('mouseenter', function() {
+        this.querySelector('i')?.classList.add('fa-bounce');
+      });
+      
+      button.addEventListener('mouseleave', function() {
+        this.querySelector('i')?.classList.remove('fa-bounce');
+      });
+    });
+
+    // Back to top button functionality
+    const backToTopButton = document.getElementById('backToTop');
+    
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.mobile-menu');
+    
+    if (mobileMenuBtn && mainNav) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('hidden');
+        // Animate hamburger icon
+        const icon = mobileMenuBtn.querySelector('i');
+        if (mainNav.classList.contains('hidden')) {
+          icon.classList.remove('fa-times');
+          icon.classList.add('fa-bars');
+        } else {
+          icon.classList.remove('fa-bars');
+          icon.classList.add('fa-times');
+        }
+      });
+    }
+
+    // Pagination and filtering functionality
+    let currentPage = 1;
+    const itemsPerPage = 6;
+    let allProducts = [];
+    let filteredProducts = [];
+
+    function initializeProducts() {
+      allProducts = Array.from(document.querySelectorAll('.product-card'));
+      filteredProducts = [...allProducts];
+      setupFilters();
+      setupPagination();
+      updateProductCount();
+    }
+
+    function setupFilters() {
+      const typeFilter = document.getElementById('typeFilter');
+      const brandFilter = document.getElementById('brandFilter');
+      const sortFilter = document.getElementById('sortFilter');
+      
+      if (typeFilter) typeFilter.addEventListener('change', filterProducts);
+      if (brandFilter) brandFilter.addEventListener('change', filterProducts);
+      if (sortFilter) sortFilter.addEventListener('change', filterProducts);
+    }
+
+    function filterProducts() {
+      const typeFilter = document.getElementById('typeFilter');
+      const brandFilter = document.getElementById('brandFilter');
+      const sortFilter = document.getElementById('sortFilter');
+      
+      const type = typeFilter ? typeFilter.value : 'all';
+      const brand = brandFilter ? brandFilter.value : 'all';
+      const sort = sortFilter ? sortFilter.value : 'default';
+      
+      filteredProducts = allProducts.filter(product => {
+        const productBrand = product.querySelector('.knauf-badge')?.textContent.trim() || '';
+        const productTitle = product.querySelector('h3')?.textContent.toLowerCase() || '';
+        
+        const brandMatch = brand === 'all' || productBrand === brand;
+        let typeMatch = type === 'all';
+        
+        if (!typeMatch) {
+          if (type === 'nhua') typeMatch = productTitle.includes('nhựa');
+          if (type === 'go') typeMatch = productTitle.includes('gỗ');
+          if (type === 'spc') typeMatch = productTitle.includes('spc');
+          if (type === 'vinyl') typeMatch = productTitle.includes('vinyl');
+        }
+        
+        return brandMatch && typeMatch;
+      });
+      
+      if (sort === 'asc' || sort === 'desc') {
+        filteredProducts.sort((a, b) => {
+          const priceA = getProductPrice(a);
+          const priceB = getProductPrice(b);
+          return sort === 'asc' ? priceA - priceB : priceB - priceA;
+        });
+      }
+      
+      currentPage = 1;
+      setupPagination();
+      updateProductCount();
+    }
+
+    function getProductPrice(product) {
+      const priceElement = product.querySelector('.text-2xl');
+      if (!priceElement) return 0;
+      const priceText = priceElement.textContent;
+      const match = priceText.match(/([0-9,]+)/);
+      return match ? parseInt(match[1].replace(/,/g, '')) : 0;
+    }
+
+    function setupPagination() {
+      const totalPages = Math.ceil(filteredProducts.length / itemsPerPage);
+      const nav = document.querySelector('.pagination-nav');
+      
+      if (!nav) return;
+      
+      let html = '';
+      
+      // Previous button
+      const prevDisabled = currentPage === 1;
+      html += `<button onclick="goToPage(${currentPage - 1})" ${prevDisabled ? 'disabled' : ''} class="px-3 py-2 border border-gray-300 rounded-md hover:bg-gray-50 transition-all duration-200 ${prevDisabled ? 'opacity-50 cursor-not-allowed' : ''}">Trước</button>`;
+      
+      // Page numbers
+      for (let i = 1; i <= totalPages; i++) {
+        const active = i === currentPage ? 'bg-[var(--knauf-blue)] text-white' : 'border border-gray-300 hover:bg-gray-50';
+        html += `<button onclick="goToPage(${i})" class="px-3 py-2 ${active} rounded-md transition-all duration-200">${i}</button>`;
+      }
+      
+      // Next button
+      const nextDisabled = currentPage === totalPages || totalPages === 0;
+      html += `<button onclick="goToPage(${currentPage + 1})" ${nextDisabled ? 'disabled' : ''} class="px-3 py-2 border border-gray-300 rounded-md hover:bg-gray-50 transition-all duration-200 ${nextDisabled ? 'opacity-50 cursor-not-allowed' : ''}">Sau</button>`;
+      
+      nav.innerHTML = html;
+      showCurrentPage();
+    }
+
+    function goToPage(page) {
+      const totalPages = Math.ceil(filteredProducts.length / itemsPerPage);
+      if (page >= 1 && page <= totalPages) {
+        currentPage = page;
+        setupPagination();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    function showCurrentPage() {
+      const start = (currentPage - 1) * itemsPerPage;
+      const end = start + itemsPerPage;
+      
+      // Hide all products first
+      allProducts.forEach(product => {
+        product.style.display = 'none';
+      });
+      
+      // Show current page products
+      filteredProducts.slice(start, end).forEach(product => {
+        product.style.display = 'block';
+      });
+    }
+
+    function updateProductCount() {
+      const count = document.querySelector('.product-count');
+      if (count) {
+        const start = (currentPage - 1) * itemsPerPage + 1;
+        const end = Math.min(currentPage * itemsPerPage, filteredProducts.length);
+        const showing = filteredProducts.length > 0 ? end - start + 1 : 0;
+        count.innerHTML = `Hiển thị <strong>${showing}</strong> trên <strong>${filteredProducts.length}</strong> sản phẩm`;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      initializeProducts();
+      setTimeout(() => {
+        animateOnScroll();
+      }, 100);
+    });
+  </script>
+</body>
+</html>

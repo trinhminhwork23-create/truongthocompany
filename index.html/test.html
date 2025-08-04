@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Công Ty TNHH Vật Tư Nội Thất Trường Thọ - Đối tác KNAUF, Vĩnh Tường, Daiichi tại Quảng Ninh</title>
+  <meta name="description" content="Đối tác chính thức Knauf, Vĩnh Tường, Daiichi tại Quảng Ninh. Chuyên cung cấp vật liệu nội thất: Tấm thạch cao, PVC, than tre, nhôm, nhựa, sàn nhựa, sàn gỗ và thi công trần, vách, sàn chuyên nghiệp.">
+  <meta name="keywords" content="vật liệu nội thất, thạch cao, sàn nhựa, tấm pvc, trần thạch cao, vách thạch cao, knauf, vĩnh tường, daiichi, quảng ninh">
+  <link rel="canonical" href="https://truongthocompany.com.vn">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ... (các style khác giữ nguyên) ... */
+    
+    /* SỬA HIỆU ỨNG TYPEWRITER */
+    .typewriter-line {
+      position: relative;
+      display: inline-block;
+      white-space: nowrap;
+      margin: 0;
+      opacity: 0;
+      overflow: hidden;
+      width: 0;
+      animation: 
+        typewriter 2.5s steps(40) 0.5s forwards, 
+        fadeIn 0.5s ease 0.5s forwards;
+      font-family: 'Inter', sans-serif;
+      font-weight: 900;
+      padding: 5px 0;
+      line-height: 1.3;
+      vertical-align: top;
+    }
+    
+    .typewriter-line::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 3px;
+      background-color: #fbbf24;
+      animation: blink 1s infinite;
+      opacity: 0;
+    }
+    
+    .typewriter-line:not(.complete)::after {
+      opacity: 1;
+    }
+    
+    @keyframes typewriter {
+      0% { 
+        width: 0;
+        opacity: 0;
+      }
+      1% {
+        opacity: 1;
+      }
+      100% { 
+        width: 100%;
+        opacity: 1;
+      }
+    }
+    
+    @keyframes blink {
+      0%, 100% { 
+        background-color: #fbbf24;
+        box-shadow: 0 0 10px rgba(251, 191, 36, 0.8);
+      }
+      50% { 
+        background-color: transparent;
+        box-shadow: none;
+      }
+    }
+    
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+    
+    /* ... (các style khác giữ nguyên) ... */
+  </style>
+</head>
+<body>
+  <!-- ... (phần body giữ nguyên) ... -->
+  
+  <script>
+    // ... (các hàm khác giữ nguyên) ... 
+    
+    // Reset and trigger typewriter animation
+    function animateSlideContent() {
+      const activeSlide = document.querySelector('.slide.active');
+      if (activeSlide) {
+        const typewriterLines = activeSlide.querySelectorAll('.typewriter-line');
+        const p = activeSlide.querySelector('p');
+        const buttons = activeSlide.querySelector('.buttons');
+        const partnerLogos = activeSlide.querySelector('.partner-logos');
+        
+        // Force reset all elements first
+        [p, buttons, partnerLogos].forEach((el) => {
+          if (el) {
+            el.style.transition = 'none';
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+          }
+        });
+        
+        // Reset typewriter lines
+        typewriterLines.forEach((line, index) => {
+          line.style.animation = 'none';
+          line.style.opacity = '0';
+          line.style.width = '0';
+          line.classList.remove('complete');
+          
+          // Force reflow
+          line.offsetHeight;
+          
+          // Trigger animation
+          setTimeout(() => {
+            const delay1 = index * 2;
+            const delay3 = delay1;
+            
+            line.style.animation = `typewriter 2s steps(30) ${delay1}s forwards, 
+                                   fadeIn 0.5s ease ${delay3}s forwards`;
+            
+            // Mark as complete after animation
+            setTimeout(() => {
+              line.classList.add('complete');
+            }, (delay1 + 2) * 1000);
+          }, 100);
+        });
+        
+        // ... (phần còn lại giữ nguyên) ...
+      }
+    }
+    
+    // ... (các hàm khác giữ nguyên) ...
+  </script>
+</body>
+</html>

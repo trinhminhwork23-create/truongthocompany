@@ -1,0 +1,1659 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Công Ty TNHH Vật Tư Nội Thất Trường Thọ - Đối tác KNAUF, Vĩnh Tường, Daiichi tại Quảng Ninh</title>
+  <meta name="description" content="Đối tác chính thức Knauf, Vĩnh Tường, Daiichi tại Quảng Ninh. Chuyên cung cấp vật liệu nội thất: Tấm thạch cao, PVC, than tre, nhôm, nhựa, sàn nhựa, sàn gỗ và thi công trần, vách, sàn chuyên nghiệp.">
+  <meta name="keywords" content="vật liệu nội thất, thạch cao, sàn nhựa, tấm pvc, trần thạch cao, vách thạch cao, knauf, vĩnh tường, daiichi, quảng ninh">
+  <link rel="canonical" href="https://truongthocompany.com.vn">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+        :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* Slider Styles */
+    .slider-container {
+      position: relative;
+      overflow: hidden;
+      height: 600px;
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 50%, #1e40af 100%);
+    }
+    
+    /* Particles Background */
+    .particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 1;
+    }
+    
+    .particle {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      33% { transform: translateY(-20px) rotate(120deg); }
+      66% { transform: translateY(10px) rotate(240deg); }
+    }
+    
+    .particle:nth-child(1) { width: 4px; height: 4px; left: 10%; animation-delay: 0s; }
+    .particle:nth-child(2) { width: 6px; height: 6px; left: 20%; animation-delay: 1s; }
+    .particle:nth-child(3) { width: 3px; height: 3px; left: 30%; animation-delay: 2s; }
+    .particle:nth-child(4) { width: 5px; height: 5px; left: 40%; animation-delay: 3s; }
+    .particle:nth-child(5) { width: 4px; height: 4px; left: 50%; animation-delay: 4s; }
+    .particle:nth-child(6) { width: 6px; height: 6px; left: 60%; animation-delay: 5s; }
+    .particle:nth-child(7) { width: 3px; height: 3px; left: 70%; animation-delay: 0.5s; }
+    .particle:nth-child(8) { width: 5px; height: 5px; left: 80%; animation-delay: 1.5s; }
+    .particle:nth-child(9) { width: 4px; height: 4px; left: 90%; animation-delay: 2.5s; }
+    .particle:nth-child(10) { width: 6px; height: 6px; left: 15%; animation-delay: 3.5s; }
+    .slider {
+      display: flex;
+      transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+      height: 100%;
+    }
+    .slide {
+      min-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      opacity: 0;
+      transition: opacity 0.8s ease, transform 0.8s ease;
+      transform: translateY(20px);
+      z-index: 2;
+    }
+    .slide.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .slide-content {
+      text-align: center;
+      max-width: 1200px;
+      padding: 0 20px;
+      transform: scale(0.95);
+      transition: transform 0.8s ease;
+    }
+    .slide.active .slide-content {
+      transform: scale(1);
+    }
+    .slide h1 {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease 0.2s;
+      font-family: 'Inter', sans-serif;
+      font-weight: 900;
+      line-height: 1.1;
+      color: #f8fafc;
+      text-shadow: 0 4px 8px rgba(0,0,0,0.4), 0 0 20px rgba(248,250,252,0.3);
+    }
+    .slide.active h1 {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Typewriter effect - CSS only */
+    .typewriter-line {
+      white-space: nowrap;
+      margin: 0;
+      opacity: 0;
+      overflow: hidden;
+      border-right: 3px solid #fbbf24;
+      width: 0;
+      animation: typewriter 2.5s steps(40) 0.5s forwards, 
+                 blink 1s infinite 3s,
+                 fadeIn 0.5s ease 0.5s forwards,
+                 removeBorder 0.1s ease 4s forwards;
+      font-family: 'Inter', sans-serif;
+      font-weight: 900;
+      display: inline-block;
+      padding: 5px 0;
+      line-height: 1.3;
+      vertical-align: top;
+    }
+    
+    .typewriter-line .text-yellow-400 {
+      color: #fbbf24 !important;
+      text-shadow: 0 0 20px rgba(251, 191, 36, 0.6), 0 2px 4px rgba(217, 119, 6, 0.4);
+      font-weight: 900;
+    }
+    
+    .typewriter-line:nth-child(2) {
+      animation-delay: 2.5s, 4.5s, 2.5s, 6.5s;
+    }
+    
+    @keyframes typewriter {
+      0% { 
+        width: 0;
+        opacity: 0;
+      }
+      1% {
+        opacity: 1;
+      }
+      100% { 
+        width: 100%;
+        opacity: 1;
+      }
+    }
+    
+    @keyframes blink {
+      0%, 50% { 
+        border-color: transparent;
+        box-shadow: none;
+      }
+      51%, 100% { 
+        border-color: transparent;
+        box-shadow: none;
+      }
+    }
+    
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes removeBorder {
+      to { 
+        border-right: none;
+      }
+    }
+    
+    /* Remove border after animation */
+    .typewriter-complete {
+      border-right: none !important;
+    }
+    
+    /* Other slide elements */
+    .slide p, .slide .buttons {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+    
+    .slide.active p {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+      transition-delay: 0.5s;
+    }
+    
+    .slide.active .buttons {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+      transition-delay: 1s;
+    }
+
+    .slider-nav {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 10;
+    }
+    .slider-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: rgba(255,255,255,0.5);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .slider-dot.active {
+      background-color: var(--knauf-orange);
+      transform: scale(1.2);
+    }
+
+    /* Header */
+    .knauf-header {
+      background: var(--knauf-gradient);
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+      transition: transform 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+    .header-hidden {
+      transform: translateY(-100%);
+    }
+    .header-visible {
+      transform: translateY(0);
+    }
+
+    /* Menu top */
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    /* Dropdown menu */
+    .dropdown-menu {
+      background: white;
+      border: 1px solid var(--knauf-gray);
+    }
+
+    /* Card sản phẩm */
+    .knauf-card {
+      background: linear-gradient(145deg, #ffffff, #f8fafc);
+      border: 1px solid var(--knauf-gray);
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    }
+    .knauf-card:hover {
+      box-shadow: 0 12px 35px rgba(37, 99, 235, 0.15);
+      transform: translateY(-8px) scale(1.02);
+    }
+
+    /* Nút chính */
+    .knauf-btn-primary {
+      background: var(--knauf-gradient);
+      color: white;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .knauf-btn-primary:hover {
+      background: var(--knauf-gradient-light);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+    }
+    .knauf-btn-primary:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.6s;
+    }
+    .knauf-btn-primary:hover:before {
+      left: 100%;
+    }
+
+    /* Nút phụ */
+    .knauf-btn-secondary {
+      background: linear-gradient(135deg, var(--knauf-orange), var(--knauf-orange-dark));
+      color: white;
+      box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+      transition: all 0.3s;
+    }
+    .knauf-btn-secondary {
+      position: relative;
+      overflow: hidden;
+    }
+    .knauf-btn-secondary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+    }
+    .knauf-btn-secondary:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transition: left 0.6s;
+    }
+    .knauf-btn-secondary:hover:before {
+      left: 100%;
+    }
+
+    /* Badge */
+    .knauf-badge {
+      background-color: var(--knauf-orange);
+      color: white;
+    }
+    
+    /* Hiệu ứng cho nút liên hệ */
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    .pulse-animation {
+      animation: pulse 2s infinite;
+    }
+
+    /* Hiệu ứng cho nút Zalo */
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+    .zalo-jump {
+      animation: zaloJump 2s infinite ease-in-out;
+      transition: all 0.3s;
+    }
+    .zalo-jump:hover {
+      animation: none;
+      transform: scale(1.1) rotate(5deg);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    /* Thành tựu */
+    .achievement-box {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+    .achievement-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    
+    .timeline-item {
+      position: relative;
+      padding-left: 30px;
+      margin-bottom: 30px;
+    }
+    .timeline-item:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      background: var(--knauf-orange);
+    }
+
+    /* Hiệu ứng hình ảnh */
+    .img-zoom {
+      transition: transform 0.5s ease;
+      overflow: hidden;
+    }
+    .img-zoom img {
+      transition: transform 0.5s ease;
+    }
+    .img-zoom:hover img {
+      transform: scale(1.2);
+    }
+
+    /* Animation Classes */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-left.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-right.show {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+    .fade-in {
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+    }
+    
+    .scale-in {
+      transform: scale(0.95);
+      opacity: 0;
+      transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .scale-in.show {
+      transform: scale(1);
+      opacity: 1;
+    }
+    
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+    .delay-4 { transition-delay: 0.4s; }
+    .delay-5 { transition-delay: 0.5s; }
+    
+    /* Hiệu ứng gạch chân tiêu đề */
+    .title-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .title-underline:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 50%;
+      height: 3px;
+      background: var(--knauf-orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.6s ease;
+    }
+    .title-underline.show:after {
+      transform: scaleX(1);
+    }
+    
+    /* Hiệu ứng hover card nâng cao */
+    .hover-card {
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1);
+    }
+    .hover-card:hover {
+      transform: perspective(1000px) rotateX(0deg) rotateY(0deg) scale(1.02);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    
+    /* Hiệu ứng nút */
+    .btn-hover-effect {
+      position: relative !important;
+      overflow: hidden !important;
+    }
+    .btn-hover-effect:after {
+      content: '' !important;
+      position: absolute !important;
+      top: 0 !important;
+      left: -100% !important;
+      width: 100% !important;
+      height: 100% !important;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent) !important;
+      transition: left 0.6s ease !important;
+      z-index: 1 !important;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100% !important;
+    }
+
+    /* Back to top button */
+    .back-to-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      background: var(--knauf-orange);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    }
+    
+    /* Sản phẩm nổi bật section */
+    .product-highlight-section {
+      padding: 80px 0;
+      background: linear-gradient(180deg, 
+        var(--knauf-blue) 0%, 
+        rgba(37, 99, 235, 0.8) 15%, 
+        rgba(37, 99, 235, 0.4) 40%, 
+        rgba(37, 99, 235, 0.1) 70%, 
+        var(--knauf-cream-light) 100%);
+      position: relative;
+      overflow: hidden;
+      margin-top: -1px;
+    }
+    .product-highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .product-item {
+      background: linear-gradient(145deg, #ffffff, #f8fafc);
+      border-radius: 20px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      transform: translateY(50px);
+      opacity: 0;
+      z-index: 2;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .product-item.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .product-item:hover {
+      transform: translateY(-15px) scale(1.05) !important;
+      box-shadow: 0 20px 40px rgba(37, 99, 235, 0.2);
+      animation: float 2s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(-15px) scale(1.05) rotate(0deg); }
+      50% { transform: translateY(-20px) scale(1.05) rotate(1deg); }
+    }
+    .product-img {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      overflow: hidden;
+      border-radius: 10px;
+      background: var(--knauf-cream);
+      padding: 15px;
+    }
+    .product-img img {
+      max-height: 100%;
+      max-width: 100%;
+      transition: transform 0.3s ease;
+    }
+    .product-item:hover .product-img img {
+      transform: scale(1.15);
+    }
+    .product-item h3 {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-top: 15px;
+      color: var(--knauf-text);
+    }
+    .best-seller {
+      position: absolute;
+      top: 15px;
+      right: -25px;
+      background: linear-gradient(45deg, #dc2626, #b91c1c);
+      color: #fbbf24;
+      width: 80px;
+      height: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      font-weight: bold;
+      box-shadow: 0 3px 8px rgba(220, 38, 38, 0.4);
+      transform: rotate(45deg);
+      z-index: 3;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+      border: 1px solid #991b1b;
+    }
+    .best-seller:before {
+      content: '';
+      position: absolute;
+      left: -5px;
+      top: 0;
+      width: 0;
+      height: 0;
+      border-top: 12.5px solid transparent;
+      border-bottom: 12.5px solid transparent;
+      border-right: 5px solid #991b1b;
+    }
+    .best-seller:after {
+      content: '';
+      position: absolute;
+      right: -5px;
+      top: 0;
+      width: 0;
+      height: 0;
+      border-top: 12.5px solid transparent;
+      border-bottom: 12.5px solid transparent;
+      border-left: 5px solid #991b1b;
+    }
+    .verified-badge {
+      color: #4CAF50;
+      margin-left: 5px;
+    }
+    .product-bg-pattern {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 400px;
+      height: 400px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><circle cx="50" cy="50" r="2" fill="%23f59e0b" opacity="0.1"/><circle cx="20" cy="20" r="1" fill="%232563eb" opacity="0.1"/><circle cx="80" cy="30" r="1.5" fill="%23f59e0b" opacity="0.1"/><circle cx="30" cy="80" r="1" fill="%232563eb" opacity="0.1"/></svg>');
+      opacity: 0.3;
+      z-index: 1;
+      animation: float 8s ease-in-out infinite;
+    }
+    
+    .product-bg-pattern::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: -200px;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.05) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: float 6s ease-in-out infinite reverse;
+    }
+
+    /* Animation cho các section */
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.8s ease;
+    }
+    .fade-in-section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+    /* Responsive design */
+    @media (max-width: 768px) {
+      .slider-container {
+        height: 500px;
+      }
+      .slider-nav {
+        bottom: 15px;
+      }
+      .slide h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+      }
+      .slide p {
+        font-size: 1.1rem;
+      }
+      .particles {
+        opacity: 0.5;
+      }
+      .typewriter-line {
+        font-size: 2rem;
+        animation-duration: 1.5s;
+      }
+      
+      .slide h1 {
+        font-size: 2.5rem;
+        line-height: 1.2;
+      }
+      @keyframes typewriter {
+        0% { width: 0; }
+        100% { width: 100%; }
+      }
+      .knauf-header nav {
+        flex-wrap: wrap;
+      }
+      .knauf-header nav a, .knauf-header nav .group {
+        margin-bottom: 8px;
+      }
+      .product-highlight-section {
+        padding: 60px 0;
+      }
+      .achievement-box {
+        padding: 20px;
+      }
+      .product-highlight-grid {
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      }
+      .product-item {
+        padding: 20px;
+      }
+      .product-item:hover {
+        transform: translateY(-10px) scale(1.02) !important;
+      }
+      .back-to-top {
+        bottom: 4rem;
+        right: 1rem;
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+    }
+    
+    /* Mobile menu */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+    
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .knauf-header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .knauf-header nav.active {
+        display: flex;
+      }
+      .knauf-header nav a, .knauf-header nav .group {
+        width: 100%;
+        padding: 10px 0;
+      }
+      .dropdown-menu {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        margin-top: 10px;
+      }
+      .top-menu > div {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+    
+    /* Form error styling */
+    .error {
+      color: #e53e3e;
+      font-size: 0.875rem;
+      margin-top: 0.25rem;
+    }
+    
+    /* Success message */
+    .success-message {
+      background: #48bb78;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 20px;
+      display: none;
+    }
+    
+    /* Partner logo styles */
+    .partner-logos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+    .partner-logo {
+      height: 60px;
+      display: flex;
+      align-items: center;
+    }
+    .partner-logo img {
+      max-height: 100%;
+      max-width: 100%;
+      filter: grayscale(100%);
+      opacity: 0.7;
+      transition: all 0.3s ease;
+    }
+    .partner-logo:hover img {
+      filter: grayscale(0);
+      opacity: 1;
+      transform: scale(1.05);
+    }
+    
+    /* Improved contrast */
+    .text-contrast {
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <!-- Nút lên đầu trang -->
+  <a href="#" class="back-to-top" aria-label="Lên đầu trang">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="text-gray-600 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110"><i class="fab fa-zalo"></i></a>
+        <div class="search-box flex items-center border border-gray-300 rounded-full px-3 py-1 transition-all duration-200 focus-within:border-[var(--knauf-blue)] focus-within:ring-1 focus-within:ring-[var(--knauf-blue)] focus-within:shadow-md">
+          <input type="text" placeholder="Tìm kiếm..." class="bg-transparent border-none outline-none w-32 text-sm">
+          <button class="text-gray-500 hover:text-[var(--knauf-blue)] transition-all duration-200 transform hover:scale-110">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <!-- Logo và nút menu mobile -->
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10" loading="lazy">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <!-- Menu chính -->
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </a>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Xương trần/vách</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Sàn gỗ, nhựa</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhựa các loại</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhôm các loại</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm chịu nước bê tông</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <!-- Nút liên hệ -->
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Slider Hero Section -->
+  <section class="slider-container relative text-white">
+    <!-- Particles Background -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+    
+    <div class="slider">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <div class="slide-content">
+          <h1 class="text-3xl md:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+            <div class="typewriter-line">GIẢI PHÁP <span class="text-yellow-400">NỘI THẤT</span></div>
+            <div class="typewriter-line">TIÊU CHUẨN <span class="text-yellow-400">QUỐC TẾ</span></div>
+          </h1>
+          
+          <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 opacity-90">
+            <i class="fas fa-star text-yellow-400 mr-2"></i>Đối tác chính thức KNAUF, Vĩnh Tường, Daiichi tại Quảng Ninh<i class="fas fa-star text-yellow-400 ml-2"></i><br>
+            <i class="fas fa-gem text-blue-300 mr-1"></i><strong>Chất lượng cao</strong> <i class="fas fa-tools text-orange-300 mx-1"></i><strong>Thi công chuyên nghiệp</strong> <i class="fas fa-shield-alt text-green-300 mx-1"></i><strong>Bảo hành dài hạn</strong>
+          </p>
+          
+          <div class="buttons flex flex-col sm:flex-row justify-center gap-4 mt-6 mr-4">
+            <a href="#" class="knauf-btn-primary px-14 py-3 rounded-full font-bold hover:shadow-lg transition transform hover:-translate-y-1 btn-hover-effect">
+              <i class="fas fa-file-alt mr-2"></i> Tải hồ sơ năng lực
+            </a>
+            <a href="#" class="knauf-btn-secondary px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition transform hover:-translate-y-1 btn-hover-effect">
+              <i class="fas fa-calculator mr-2"></i> Báo giá
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slide 2 -->
+      <div class="slide">
+        <div class="slide-content">
+          <h1 class="text-3xl md:text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+            <div class="typewriter-line">CHẤT LƯỢNG <span class="text-yellow-400">CAO CẤP</span></div>
+            <div class="typewriter-line">GIÁ TRỊ <span class="text-yellow-400">VIỆT NAM</span></div>
+          </h1>
+          
+          <p class="text-lg md:text-xl max-w-2xl mx-auto mb-8 opacity-90">
+            <i class="fas fa-crown text-yellow-400 mr-2"></i><strong>Chuyên cung cấp và thi công vật liệu nội thất cao cấp</strong><i class="fas fa-crown text-yellow-400 ml-2"></i><br>
+            <i class="fas fa-map-marker-alt text-red-400 mr-1"></i>Toàn tỉnh QN <i class="fas fa-clock text-blue-300 mx-1"></i>Giao hàng nhanh <i class="fas fa-handshake text-green-300 mx-1"></i>Tư vấn miễn phí
+          </p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slider Navigation -->
+    <div class="slider-nav">
+      <div class="slider-dot active" data-slide="0"></div>
+      <div class="slider-dot" data-slide="1"></div>
+    </div>
+  </section>
+
+  <!-- SECTION SẢN PHẨM NỔI BẬT -->
+  <section class="product-highlight-section fade-in-section">
+    <div class="product-bg-pattern"></div>
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16 fade-in-up">
+        <h2 class="text-3xl font-bold mb-3 text-white">SẢN PHẨM <span class="text-[var(--knauf-orange)] title-underline">NỔI BẬT</span></h2>
+        <div class="w-20 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+        <p class="mt-4 text-white/90 max-w-2xl mx-auto">
+          Các sản phẩm chất lượng cao được nhập khẩu chính hãng từ KNAUF, Vĩnh Tường, Daiichi
+        </p>
+      </div>
+      
+      <div class="product-highlight-grid">
+        <a href="tamthachcao(nhom).html" class="product-item fade-in-up reset-on-scroll delay-1 hover-card">
+          <div class="product-img img-zoom">
+            <img src="Knauf_UltraMoist_9-0mm.webp" alt="Tấm thạch cao" loading="lazy">
+          </div>
+          <h3>Tấm thạch cao <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="san(nhom).html" class="product-item fade-in-up reset-on-scroll delay-2 hover-card">
+          <div class="product-img img-zoom">
+            <img src="https://thegioitrangtri3d.com/wp-content/uploads/2022/08/san-go-hem-khoa-spc-mikado-san-go-nhua-cao-cap-tphcm-thi-cong-san-go-nhua.jpg" alt="Sàn nhựa" loading="lazy">
+          </div>
+          <h3>Sàn nhựa <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="nhua(nhom).html" class="product-item fade-in-up reset-on-scroll delay-3 hover-card">
+          <div class="product-img img-zoom">
+            <img src="https://hthsaigon.com/wp-content/uploads/2022/07/lam-song-ngoai-troi.jpg" class="w-full h-full object-cover"  alt="Tấm PVC" loading="lazy">
+          </div>
+          <h3>Tấm ốp PVC <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="xuong(nhom).html" class="product-item fade-in-up reset-on-scroll delay-4 hover-card">
+          <div class="product-img img-zoom">
+          <img src="https://s7g10.scene7.com/is/image/knauf/Ultra-01-02?fit=wrap&fmt=webp&hei=800&wid=1264" class="w-full h-full object-cover" alt="Xương trần" loading="lazy">
+          </div>
+          <h3>Xương trần/vách <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="nhom(nhom).html" class="product-item fade-in-up reset-on-scroll delay-5 hover-card">
+          <div class="product-img img-zoom">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs4ti04BOkDlYYkoweiY9c2fX1152djQN43Q&s" alt="Nhôm các loại" loading="lazy">
+          </div>
+          <h3>Nhôm các loại <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="phukien(nhom).html" class="product-item fade-in-up reset-on-scroll delay-1 hover-card">
+          <div class="product-img img-zoom">
+<img src="https://s7g10.scene7.com/is/image/knauf/Kh%C3%B3a%20li%C3%AAn%20k%E1%BA%BFt%20Xtra" class="w-full h-full object-cover" alt="Phụ kiện hoàn thiện" loading="lazy">
+          </div>
+          <h3>Phụ kiện <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="tambetong(nhom).html" class="product-item fade-in-up reset-on-scroll delay-2 hover-card">
+          <div class="product-img img-zoom">
+<img src="https://s7g10.scene7.com/is/image/knauf/csm_ACB_Outdoor_Front" class="w-full h-full object-cover" alt="Tấm chịu nước" loading="lazy">
+          </div>
+          <h3>Tấm chịu nước bê tông <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+        
+        <a href="gomdf(nhom).html" class="product-item fade-in-up reset-on-scroll delay-3 hover-card">
+          <div class="product-img img-zoom">
+<img src="https://thietkevanphong.pro/wp-content/uploads/2020/10/go-mdf-la-gi11.jpg" class="w-full h-full object-cover" alt="Gỗ MDF" loading="lazy">
+          </div>
+          <h3>Gỗ MDF, ván phủ film <i class="fas fa-check-circle verified-badge"></i></h3>
+          <div class="best-seller">BÁN CHẠY</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trang Thành tựu -->
+ 
+  <!-- Trang Về công ty -->
+  <section class="py-16 bg-[var(--knauf-cream-light)] fade-in-section">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8 fade-in-left">
+          <h2 class="text-3xl font-bold mb-6 text-[var(--knauf-text)]">VỀ <span class="text-[var(--knauf-blue)] title-underline">CÔNG TY TRƯỜNG THỌ</span></h2>
+          <div class="w-20 h-1 bg-[var(--knauf-orange)] mb-6"></div>
+          
+          <div class="space-y-4">
+            <div class="timeline-item fade-in-up delay-1">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)]">2020 - Thành lập</h3>
+              <p>Công ty TNHH Vật Tư Nội Thất Trường Thọ được thành lập với sứ mệnh mang lại giải pháp nội thất hiện đại cho Quảng Ninh.</p>
+            </div>
+            
+            <div class="timeline-item fade-in-up delay-2">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)]">2021 - Đối tác chính thức</h3>
+              <p>Trở thành đối tác chính thức của KNAUF tại Quảng Ninh, đồng thời hợp tác với Vĩnh Tường và Daiichi.</p>
+            </div>
+            
+            <div class="timeline-item fade-in-up delay-3">
+              <h3 class="text-xl font-bold text-[var(--knauf-blue)]">2023 - Mở rộng</h3>
+              <p>Mở rộng quy mô với 2 kho lớn tại Cẩm Phả và Hạ Long, phục vụ khách hàng toàn tỉnh Quảng Ninh.</p>
+            </div>
+          </div>
+          
+        <div class="mt-8 fade-in-up delay-4">
+  <h4 class="text-xl font-bold text-[var(--knauf-blue)] mb-3">Đối tác chính thức:</h4>
+  <div class="flex space-x-4">
+    <img src="logokn2.png" alt="KNAUF" class="h-10" loading="lazy">
+    <img src="logovt.png" alt="Vĩnh Tường" class="h-10" loading="lazy">
+    <img src="logodc.png" alt="Daiichi" class="h-10" loading="lazy">
+  </div>
+</div>
+          
+          <a href="#" class="knauf-btn-primary inline-block mt-6 px-6 py-2 rounded-full font-bold btn-hover-effect fade-in-up delay-5">
+            Tìm hiểu thêm <i class="fas fa-arrow-right ml-2"></i>
+          </a>
+        </div>
+        
+        <div class="md:w-1/2 fade-in-right">
+          <img src="anhslide1.jpg" alt="Truong Tho Company team standing together in front of the company building, smiling and appearing welcoming and professional. The background shows the company logo and modern office environment. The atmosphere is friendly and trustworthy." class="rounded-lg shadow-lg w-full img-zoom hover-card" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trang Liên hệ -->
+  <section class="py-16 bg-[var(--knauf-cream-light)] fade-in-section">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-12 fade-in-up">
+        <h2 class="text-3xl font-bold mb-3 text-[var(--knauf-text)]">LIÊN HỆ <span class="text-[var(--knauf-blue)] title-underline">TRƯỜNG THỌ</span></h2>
+        <div class="w-20 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <div class="bg-white p-8 rounded-lg shadow-md fade-in-left delay-1 hover-card">
+          <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">KHO HẠ LONG</h3>
+          <address class="not-italic">
+            <p class="mb-3 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-3 text-[var(--knauf-orange)]"></i>
+              <span>Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-3 flex items-center">
+              <i class="fas fa-phone-alt mr-3 text-[var(--knauf-orange)]"></i>
+              <span>0901 500 299 - 0902 004 388</span>
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-clock mr-3 text-[var(--knauf-orange)]"></i>
+              <span>Thứ 2 - Thứ 7: 8:00 - 17:00</span>
+            </p>
+          </address>
+          <div class="mt-4">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3725.597053304637!2d107.07871417383092!3d20.968690980665606!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314a59515297a125%3A0xccd8e05c0a5988a5!2zVEjhuqFjaCBDYW8gVHLGsOG7nW5nIFRo4buN!5e0!3m2!1svi!2s!4v1754312532371!5m2!1svi!2s" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+        
+        <div class="bg-white p-8 rounded-lg shadow-md fade-in-right delay-2 hover-card">
+          <h3 class="text-xl font-bold mb-4 text-[var(--knauf-blue)]">KHO CẨM PHẢ</h3>
+          <address class="not-italic">
+            <p class="mb-3 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-3 text-[var(--knauf-orange)]"></i>
+              <span>Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+            <p class="mb-3 flex items-center">
+              <i class="fas fa-phone-alt mr-3 text-[var(--knauf-orange)]"></i>
+              <span>093 688 4556</span>
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-clock mr-3 text-[var(--knauf-orange)]"></i>
+              <span>Thứ 2 - Thứ 7: 8:00 - 17:00</span>
+            </p>
+          </address>
+          <div class="mt-4">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3809.536228220336!2d107.29581983202128!3d21.005575260443795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x314b01d3b01aaa9b%3A0x4924b12bf7cf6b5a!2zMSBUaOG6r25nIEzhu6NpLCBD4bqpbSBTxqFuLCBD4bqpbSBQaOG6oywgUXXhuqNuZyBOaW5oLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1754312645673!5m2!1svi!2s" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Form liên hệ -->
+      <div class="bg-white p-8 rounded-lg shadow-md max-w-3xl mx-auto fade-in-up delay-3 hover-card">
+        <h3 class="text-xl font-bold mb-6 text-center text-[var(--knauf-blue)]">ĐĂNG KÝ NHẬN BÁO GIÁ</h3>
+        <div class="success-message" id="success-message">
+          <i class="fas fa-check-circle mr-2"></i> Đã gửi thông tin thành công! Chúng tôi sẽ liên hệ với bạn sớm nhất.
+        </div>
+        <form class="grid grid-cols-1 md:grid-cols-2 gap-6" id="contact-form">
+          <div class="fade-in-up delay-4">
+            <label for="name" class="block mb-2 font-medium">Họ và tên <span class="text-red-500">*</span></label>
+            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)]" required>
+            <div class="error text-red-500 text-sm mt-1 hidden">Vui lòng nhập họ tên</div>
+          </div>
+          <div class="fade-in-up delay-5">
+            <label for="phone" class="block mb-2 font-medium">Số điện thoại <span class="text-red-500">*</span></label>
+            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)]" required>
+            <div class="error text-red-500 text-sm mt-1 hidden">Vui lòng nhập số điện thoại hợp lệ</div>
+          </div>
+          <div class="fade-in-up delay-6">
+            <label for="email" class="block mb-2 font-medium">Email</label>
+            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)]">
+            <div class="error text-red-500 text-sm mt-1 hidden">Email không hợp lệ</div>
+          </div>
+          <div class="fade-in-up delay-7">
+            <label for="service" class="block mb-2 font-medium">Dịch vụ quan tâm <span class="text-red-500">*</span></label>
+            <select id="service" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)]" required>
+              <option value="">Chọn dịch vụ</option>
+              <option value="thach-cao">Trần thạch cao</option>
+              <option value="tuong-thach-cao">Vách thạch cao</option>
+              <option value="san-nhua">Sàn nhựa/gỗ</option>
+              <option value="vat-lieu">Vật liệu nội thất</option>
+              <option value="tu-van">Tư vấn thiết kế</option>
+            </select>
+            <div class="error text-red-500 text-sm mt-1 hidden">Vui lòng chọn dịch vụ</div>
+          </div>
+          <div class="md:col-span-2 fade-in-up delay-8">
+            <label for="message" class="block mb-2 font-medium">Nội dung yêu cầu</label>
+            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[var(--knauf-blue)]"></textarea>
+          </div>
+          <div class="md:col-span-2 text-center fade-in-up delay-9">
+            <button type="submit" class="knauf-btn-primary px-8 py-3 rounded-full font-bold hover:shadow-lg btn-hover-effect">
+              GỬI YÊU CẦU <i class="fas fa-paper-plane ml-2"></i>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12 fade-in-section">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <!-- Cột 1 -->
+        <div class="fade-in-left">
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mx-auto md:mx-0 mb-3" loading="lazy">
+          <p class="opacity-90">Công Ty TNHH Vật Tư Nội Thất Trường Thọ</p>
+          
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+              <!-- Zalo Button -->
+    <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+          </div>
+        </div>
+        
+        <!-- Cột 2 -->
+        <div class="fade-in-up delay-1">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">KHO HÀNG</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Hạ Long: Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Cẩm Phả: Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+          </address>
+        </div>
+        
+        <!-- Cột 3 -->
+        <div class="fade-in-up delay-2">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-[var(--knauf-orange)]"></i>
+              truongthocompany2020@gmail.com
+            </p>
+          </address>
+        </div>
+        
+        <!-- Cột 4 -->
+        <div class="fade-in-right delay-3">
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md" aria-label="Đăng ký">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm fade-in">
+        <p>© 2020 Công Ty TNHH Vật Tư Nội Thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Create more particles dynamically
+    function createParticles() {
+      const particlesContainer = document.querySelector('.particles');
+
+      for (let i = 0; i < 20; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+
+        particle.style.left = `${Math.random() * 100}%`;
+        particle.style.top = `${Math.random() * 100}%`;
+        particle.style.width = particle.style.height = `${Math.random() * 4 + 2}px`;
+        particle.style.animationDelay = `${Math.random() * 6}s`;
+        particle.style.animationDuration = `${Math.random() * 4 + 4}s`;
+
+        particlesContainer.appendChild(particle);
+      }
+    }
+    
+    // Reset and trigger typewriter animation
+    function animateSlideContent() {
+      const activeSlide = document.querySelector('.slide.active');
+      if (activeSlide) {
+        const typewriterLines = activeSlide.querySelectorAll('.typewriter-line');
+        const p = activeSlide.querySelector('p');
+        const buttons = activeSlide.querySelector('.buttons');
+        const partnerLogos = activeSlide.querySelector('.partner-logos');
+        
+        // Force reset all elements first
+        [p, buttons, partnerLogos].forEach((el) => {
+          if (el) {
+            el.style.transition = 'none';
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+          }
+        });
+        
+        // Reset typewriter lines
+        typewriterLines.forEach((line, index) => {
+          line.style.animation = 'none';
+          line.style.opacity = '0';
+          line.style.width = '0';
+          line.style.borderRight = '3px solid var(--knauf-orange)';
+          line.classList.remove('typewriter-complete');
+          
+          // Force reflow
+          line.offsetHeight;
+          
+          // Trigger animation
+          setTimeout(() => {
+            const delay1 = index * 2;
+            const delay2 = delay1 + 2;
+            const delay3 = delay1;
+            
+            line.style.animation = `typewriter 2s steps(30) ${delay1}s forwards, 
+                                   blink 1s infinite ${delay2}s,
+                                   fadeIn 0.5s ease ${delay3}s forwards`;
+            
+            // Remove border after animation completes
+            setTimeout(() => {
+              line.classList.add('typewriter-complete');
+            }, (delay1 + 2.5) * 1000);
+          }, 100);
+        });
+        
+        // Force reflow and re-enable transitions
+        setTimeout(() => {
+          [p, buttons, partnerLogos].forEach((el) => {
+            if (el) {
+              el.offsetHeight; // Force reflow
+              el.style.transition = 'all 0.8s ease';
+            }
+          });
+          
+          // Animate elements back in with proper delays
+          setTimeout(() => {
+            if (p) {
+              p.style.opacity = '1';
+              p.style.transform = 'translateY(0)';
+            }
+          }, 500);
+          
+          setTimeout(() => {
+            if (buttons) {
+              buttons.style.opacity = '1';
+              buttons.style.transform = 'translateY(0)';
+            }
+          }, 1000);
+          
+          setTimeout(() => {
+            if (partnerLogos) {
+              partnerLogos.style.opacity = '1';
+              partnerLogos.style.transform = 'translateY(0)';
+            }
+          }, 1500);
+        }, 50);
+      }
+    }
+    
+    // Slider functionality
+    const slider = document.querySelector('.slider');
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.slider-dot');
+    let currentSlide = 0;
+    const slideCount = slides.length;
+    
+    function goToSlide(index) {
+      // Reset all slides first
+      slides.forEach(slide => {
+        slide.classList.remove('active');
+      });
+      
+      currentSlide = index;
+      slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+      
+      // Update slide active states
+      setTimeout(() => {
+        slides[currentSlide].classList.add('active');
+      }, 100);
+      
+      // Update dots
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentSlide);
+      });
+      
+      // Animate new slide content
+      setTimeout(() => {
+        animateSlideContent();
+      }, 400);
+    }
+    
+    // Auto slide change
+    let slideInterval = setInterval(() => {
+      currentSlide = (currentSlide + 1) % slideCount;
+      goToSlide(currentSlide);
+    }, 8000);
+    
+
+    // Pause on hover
+    slider.addEventListener('mouseenter', () => {
+      clearInterval(slideInterval);
+    });
+    
+    slider.addEventListener('mouseleave', () => {
+      slideInterval = setInterval(() => {
+        currentSlide = (currentSlide + 1) % slideCount;
+        goToSlide(currentSlide);
+      }, 8000);
+    });
+    
+    // Dot click events using event delegation
+    document.querySelector('.slider-nav').addEventListener('click', (e) => {
+      if (e.target.classList.contains('slider-dot')) {
+        goToSlide(parseInt(e.target.dataset.slide));
+      }
+    });
+    
+    // Scroll animations with Intersection Observer
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          } else {
+            // Reset animation when scrolling up (only for elements with reset-on-scroll class)
+            if (entry.target.classList.contains('reset-on-scroll')) {
+              entry.target.classList.remove('show');
+            }
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .fade-in, .scale-in, .title-underline, .product-item, .fade-in-section').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    // Initialize everything on page load
+    window.addEventListener('load', () => {
+      createParticles();
+      animateOnScroll();
+      setTimeout(() => {
+        animateSlideContent();
+      }, 500);
+    });
+    window.addEventListener('scroll', animateOnScroll);
+    
+    // Header scroll behavior with debounce
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    let scrollTimeout;
+    
+    function handleScroll() {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    }
+    
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 50);
+    });
+
+    // Add hover effect to all buttons with btn-hover-effect class
+    document.querySelectorAll('.btn-hover-effect').forEach(button => {
+      button.addEventListener('mouseenter', function() {
+        this.querySelector('i')?.classList.add('fa-bounce');
+      });
+      
+      button.addEventListener('mouseleave', function() {
+        this.querySelector('i')?.classList.remove('fa-bounce');
+      });
+    });
+
+    // Back to top button
+    const backToTopButton = document.querySelector('.back-to-top');
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Show/hide back to top button based on scroll position
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.knauf-header nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+      });
+    }
+    
+    // Dynamic greeting based on time
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    
+    // Update greeting on page load and every minute
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+    
+    // Contact form validation
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        let isValid = true;
+        
+        // Clear previous errors
+        document.querySelectorAll('.error').forEach(el => {
+          el.classList.add('hidden');
+        });
+        
+        // Validate name
+        const nameInput = document.getElementById('name');
+        if (!nameInput.value.trim()) {
+          nameInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        // Validate phone
+        const phoneInput = document.getElementById('phone');
+        const phoneRegex = /^\d{10,11}$/;
+        if (!phoneInput.value.trim()) {
+          phoneInput.nextElementSibling.textContent = 'Vui lòng nhập số điện thoại';
+          phoneInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        } else if (!phoneRegex.test(phoneInput.value.trim())) {
+          phoneInput.nextElementSibling.textContent = 'Số điện thoại không hợp lệ';
+          phoneInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        // Validate email
+        const emailInput = document.getElementById('email');
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (emailInput.value.trim() && !emailRegex.test(emailInput.value.trim())) {
+          emailInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        // Validate service
+        const serviceInput = document.getElementById('service');
+        if (!serviceInput.value) {
+          serviceInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        if (isValid) {
+          // Simulate form submission success
+          document.getElementById('success-message').style.display = 'block';
+          contactForm.reset();
+          
+          // Hide success message after 5 seconds
+          setTimeout(() => {
+            document.getElementById('success-message').style.display = 'none';
+          }, 5000);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Báo Giá Miễn Phí - Công Ty TNHH Vật Tư Nội Thất Trường Thọ</title>
+  <meta name="description" content="Báo giá miễn phí vật liệu nội thất KNAUF, Vĩnh Tường, Daiichi. Tư vấn chuyên nghiệp, giá cả cạnh tranh tại Quảng Ninh">
+  <meta name="keywords" content="báo giá thạch cao, báo giá sàn nhựa, báo giá vật liệu nội thất, knauf giá, vĩnh tường giá">
+  <link rel="canonical" href="https://truongthocompany.com.vn/baogia.html">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --knauf-blue: #2563eb;
+      --knauf-blue-dark: #1e40af;
+      --knauf-blue-light: #3b82f6;
+      --knauf-cream: #F5F0E6;
+      --knauf-cream-light: #F9F7F3;
+      --knauf-orange: #f59e0b;
+      --knauf-orange-dark: #d97706;
+      --knauf-gray: #D6E2E9;
+      --knauf-text: #1f2937;
+      --knauf-text-light: #4b5563;
+      --knauf-gradient: linear-gradient(135deg, #2563eb, #1e40af);
+      --knauf-gradient-light: linear-gradient(135deg, #3b82f6, #2563eb);
+      --knauf-accent: #10b981;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background-color: var(--knauf-cream);
+      color: var(--knauf-text);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* Header */
+    .knauf-header {
+      background: var(--knauf-gradient);
+      box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3);
+      transition: transform 0.3s ease;
+      backdrop-filter: blur(10px);
+    }
+    .header-hidden { transform: translateY(-100%); }
+    .header-visible { transform: translateY(0); }
+
+    .top-menu {
+      background: white;
+      padding: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-box {
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      padding: 5px 15px;
+    }
+    .search-box input {
+      outline: none;
+      border: none;
+      width: 150px;
+    }
+
+    .dropdown-menu {
+      background: white;
+      border: 1px solid var(--knauf-gray);
+    }
+
+    /* Buttons */
+    .knauf-btn-primary {
+      background: var(--knauf-gradient);
+      color: white;
+      transition: all 0.3s;
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .knauf-btn-primary:hover {
+      background: var(--knauf-gradient-light);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+    }
+
+    .knauf-btn-secondary {
+      background: linear-gradient(135deg, var(--knauf-orange), var(--knauf-orange-dark));
+      color: white;
+      box-shadow: 0 4px 15px rgba(245, 158, 11, 0.3);
+      transition: all 0.3s;
+    }
+
+    .btn-hover-effect {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-hover-effect:after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      transition: all 0.6s ease;
+    }
+    .btn-hover-effect:hover:after {
+      left: 100%;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: var(--knauf-gradient);
+      padding: 100px 0;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -50%;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    }
+
+    /* Price Calculator */
+    .calculator-section {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      padding: 40px;
+      margin: -50px auto 0;
+      position: relative;
+      z-index: 10;
+      max-width: 800px;
+    }
+
+    .calculator-input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 2px solid #e5e7eb;
+      border-radius: 10px;
+      font-size: 16px;
+      transition: all 0.3s;
+    }
+    .calculator-input:focus {
+      outline: none;
+      border-color: var(--knauf-blue);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+
+    .calculator-result {
+      background: var(--knauf-gradient);
+      color: white;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    /* Service Packages */
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .package-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      transition: all 0.4s;
+      position: relative;
+      overflow: hidden;
+    }
+    .package-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 35px rgba(37, 99, 235, 0.2);
+    }
+
+    .package-card.featured {
+      border: 3px solid var(--knauf-orange);
+      transform: scale(1.05);
+    }
+    .package-card.featured::before {
+      content: 'PHỔ BIẾN NHẤT';
+      position: absolute;
+      top: 20px;
+      right: -30px;
+      background: var(--knauf-orange);
+      color: white;
+      padding: 5px 40px;
+      font-size: 12px;
+      font-weight: bold;
+      transform: rotate(45deg);
+    }
+
+    .package-price {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: var(--knauf-blue);
+      margin: 20px 0;
+    }
+
+    .package-features {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .package-features li {
+      padding: 8px 0;
+      border-bottom: 1px solid #f3f4f6;
+      display: flex;
+      align-items: center;
+    }
+    .package-features li:last-child {
+      border-bottom: none;
+    }
+    .package-features li i {
+      color: var(--knauf-accent);
+      margin-right: 10px;
+    }
+
+    /* Price Table */
+    .price-table {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    .price-table th {
+      background: var(--knauf-blue);
+      color: white;
+      padding: 15px;
+      font-weight: 600;
+    }
+    .price-table td {
+      padding: 12px 15px;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .price-table tr:hover {
+      background: var(--knauf-cream-light);
+    }
+
+    /* Animation Classes */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.6s ease;
+    }
+    .fade-in-up.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .title-underline {
+      position: relative;
+      display: inline-block;
+    }
+    .title-underline:after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 50%;
+      height: 3px;
+      background: var(--knauf-orange);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.6s ease;
+    }
+    .title-underline.show:after {
+      transform: scaleX(1);
+    }
+
+    /* Back to top */
+    .back-to-top {
+      position: fixed;
+      bottom: 6rem;
+      right: 1.5rem;
+      background: var(--knauf-orange);
+      color: white;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+      z-index: 40;
+      opacity: 0;
+      visibility: hidden;
+    }
+    .back-to-top.show {
+      opacity: 1;
+      visibility: visible;
+    }
+    .back-to-top:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 8px rgba(0,0,0,0.15);
+    }
+
+    @keyframes zaloJump {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(-8px) rotate(5deg); }
+      50% { transform: translateY(0) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(-5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    .text-contrast {
+      color: #222;
+    }
+
+    .success-message {
+      background: #48bb78;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 20px;
+      display: none;
+    }
+
+    .error {
+      color: #e53e3e;
+      font-size: 0.875rem;
+      margin-top: 0.25rem;
+    }
+
+    @media (max-width: 768px) {
+      .calculator-section {
+        margin: -30px 20px 0;
+        padding: 30px 20px;
+      }
+      .package-grid {
+        grid-template-columns: 1fr;
+      }
+      .package-card.featured {
+        transform: none;
+      }
+      .back-to-top {
+        bottom: 4rem;
+        right: 1rem;
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+      .knauf-header nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--knauf-blue);
+        padding: 15px;
+        flex-direction: column;
+        z-index: 100;
+      }
+      .knauf-header nav.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Zalo Button -->
+  <a href="https://zalo.me/0901500299" class="fixed right-4 bottom-4 z-50 bg-white p-3 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300" style="animation: zaloJump 2s infinite ease-in-out;" aria-label="Chat với Trường Thọ qua Zalo">
+    <img src="Zalo.png" alt="Zalo" class="w-10 h-10 rounded-full" loading="lazy">
+  </a>
+
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" aria-label="Lên đầu trang">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+
+  <!-- Top Menu -->
+  <div class="top-menu">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+      <div class="text-sm text-gray-600" id="greeting-text">
+        <i id="greeting-icon" class="mr-2"></i>
+        <span id="greeting-message">Chào mừng bạn đã đến với Trường Thọ</span>
+        <i class="fas fa-smile ml-2 text-yellow-500"></i>
+      </div>
+      <div class="flex items-center space-x-4">
+        <a href="#" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://zalo.me/0901500299" class="text-contrast hover:text-[var(--knauf-blue)]" aria-label="Zalo"><i class="fab fa-zalo"></i></a>
+        <div class="search-box flex items-center">
+          <input type="text" placeholder="Tìm kiếm..." aria-label="Tìm kiếm sản phẩm">
+          <button aria-label="Tìm kiếm"><i class="fas fa-search text-gray-500"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="knauf-header text-white sticky top-0 z-40 header-visible">
+    <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center justify-between w-full md:w-auto">
+        <div class="flex items-center mb-4 md:mb-0">
+          <img src="logo.png" alt="Trường Thọ" class="h-10" loading="lazy">
+          <span class="ml-3 text-xl font-medium">TRƯỜNG THỌ</span>
+        </div>
+        <button class="mobile-menu-btn md:hidden" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      
+      <nav class="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-4 md:mt-0">
+        <a href="index.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Trang chủ</a>
+        
+        <div class="relative group">
+          <a href="categoryproducts.html" class="px-3 py-1 rounded hover:bg-white/10 flex items-center">
+            Sản phẩm <i class="fas fa-chevron-down ml-1 text-sm"></i>
+          </a>
+          <div class="dropdown-menu absolute left-0 mt-1 w-48 rounded-md shadow-lg py-1 hidden group-hover:block z-10">
+            <a href="tamthachcao(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm thạch cao</a>
+            <a href="xuong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Xương trần/vách</a>
+            <a href="san(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Sàn gỗ, nhựa</a>
+            <a href="nhua(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhựa các loại</a>
+            <a href="nhom(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Nhôm các loại</a>
+            <a href="phukien(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Phụ kiện</a>
+            <a href="tambetong(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Tấm chịu nước bê tông</a>
+            <a href="gomdf(nhom).html" class="block px-4 py-2 text-[var(--knauf-text)] hover:bg-[var(--knauf-gray)]">Gỗ MDF, ván phủ film</a>
+          </div>
+        </div>
+        
+        <a href="duan.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Dự án</a>
+        <a href="baogia.html" class="px-3 py-1 rounded bg-white/20 hover:bg-white/30 transition">Báo giá</a>
+        <a href="vechungtoi.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Về chúng tôi</a>
+        <a href="lienhe.html" class="px-3 py-1 rounded hover:bg-white/10 transition">Liên hệ</a>
+      </nav>
+      
+      <a href="tel:0901500299" class="mt-4 md:mt-0 bg-white text-blue-600 px-5 py-2 rounded-full font-medium hover:bg-opacity-90 transition btn-hover-effect">
+        <i class="fas fa-phone-alt mr-2"></i> Liên hệ ngay
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container mx-auto px-6 text-center">
+      <div class="max-w-4xl mx-auto">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight fade-in-up">
+          BÁO GIÁ <span class="text-[var(--knauf-orange)]">MIỄN PHÍ</span>
+        </h1>
+        <p class="text-xl max-w-2xl mx-auto mb-8 opacity-90 fade-in-up">
+          Tư vấn chuyên nghiệp - Báo giá minh bạch - Vật liệu chính hãng KNAUF, Vĩnh Tường, Daiichi
+        </p>
+        <div class="fade-in-up">
+          <a href="#calculator" class="knauf-btn-primary px-8 py-3 rounded-full font-bold transition-all duration-300 transform hover:-translate-y-1 hover:shadow-lg hover:bg-blue-600">
+            Tính giá ngay <i class="fas fa-calculator ml-2"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Price Calculator -->
+  <section class="py-16">
+    <div class="container mx-auto px-6">
+      <div id="calculator" class="calculator-section fade-in-up">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl font-bold mb-3 text-[var(--knauf-text)]">CÔNG CỤ <span class="text-[var(--knauf-blue)]">TÍNH GIÁ</span></h2>
+          <p class="text-[var(--knauf-text-light)]">Ước tính chi phí dự án của bạn một cách nhanh chóng</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium mb-2">Diện tích (m²)</label>
+            <input type="number" id="area" class="calculator-input" placeholder="Nhập diện tích..." min="1">
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2">Loại vật liệu</label>
+            <select id="material" class="calculator-input">
+              <option value="">Chọn loại vật liệu</option>
+              <option value="thachcao" data-price="150000">Trần thạch cao KNAUF (150,000 VNĐ/m²)</option>
+              <option value="sannhua" data-price="200000">Sàn nhựa cao cấp (200,000 VNĐ/m²)</option>
+              <option value="pvc" data-price="120000">Tấm PVC ốp tường (120,000 VNĐ/m²)</option>
+              <option value="xuongtran" data-price="80000">Xương trần CD/UD (80,000 VNĐ/m²)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <label class="block text-sm font-medium mb-2">Dịch vụ bổ sung</label>
+          <div class="grid md:grid-cols-2 gap-4">
+            <label class="flex items-center">
+              <input type="checkbox" id="design" class="mr-2" data-price="50000">
+              <span>Thiết kế 3D (+50,000 VNĐ/m²)</span>
+            </label>
+            <label class="flex items-center">
+              <input type="checkbox" id="installation" class="mr-2" data-price="100000">
+              <span>Thi công (+100,000 VNĐ/m²)</span>
+            </label>
+          </div>
+        </div>
+
+        <button onclick="calculatePrice()" class="knauf-btn-primary w-full mt-6 py-3 rounded-full font-bold btn-hover-effect">
+          <i class="fas fa-calculator mr-2"></i> TÍNH GIÁ NGAY
+        </button>
+
+        <div id="result" class="calculator-result" style="display: none;">
+          <h3 class="text-xl font-bold mb-2">Ước tính chi phí</h3>
+          <div class="text-3xl font-bold" id="total-price">0 VNĐ</div>
+          <p class="mt-2 opacity-90">*Giá chỉ mang tính chất tham khảo. Liên hệ để có báo giá chính xác nhất.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+ 
+
+  <!-- Contact Form -->
+  <section class="py-16 bg-[var(--knauf-cream-light)]">
+    <div class="container mx-auto px-6">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-12 fade-in-up">
+          <h2 class="text-3xl font-bold mb-3 text-[var(--knauf-text)]">YÊU CẦU <span class="text-[var(--knauf-blue)] title-underline">BÁO GIÁ</span></h2>
+          <div class="w-20 h-1 bg-[var(--knauf-orange)] mx-auto"></div>
+          <p class="mt-4 text-[var(--knauf-text-light)]">
+            Để lại thông tin để nhận báo giá chi tiết và tư vấn miễn phí
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-lg shadow-md fade-in-up">
+          <div class="success-message" id="success-message">
+            <i class="fas fa-check-circle mr-2"></i> Đã gửi yêu cầu thành công! Chúng tôi sẽ liên hệ với bạn trong 30 phút.
+          </div>
+          
+          <form class="grid grid-cols-1 md:grid-cols-2 gap-6" id="quote-form">
+            <div>
+              <label for="name" class="block mb-2 font-medium">Họ và tên <span class="text-red-500">*</span></label>
+              <input type="text" id="name" class="calculator-input" required>
+              <div class="error hidden">Vui lòng nhập họ tên</div>
+            </div>
+            <div>
+              <label for="phone" class="block mb-2 font-medium">Số điện thoại <span class="text-red-500">*</span></label>
+              <input type="tel" id="phone" class="calculator-input" required>
+              <div class="error hidden">Vui lòng nhập số điện thoại hợp lệ</div>
+            </div>
+            <div>
+              <label for="email" class="block mb-2 font-medium">Email</label>
+              <input type="email" id="email" class="calculator-input">
+            </div>
+            <div>
+              <label for="project-type" class="block mb-2 font-medium">Loại dự án <span class="text-red-500">*</span></label>
+              <select id="project-type" class="calculator-input" required>
+                <option value="">Chọn loại dự án</option>
+                <option value="nha-o">Nhà ở</option>
+                <option value="van-phong">Văn phòng</option>
+                <option value="khach-san">Khách sạn</option>
+                <option value="cong-trinh">Công trình công cộng</option>
+              </select>
+              <div class="error hidden">Vui lòng chọn loại dự án</div>
+            </div>
+            <div class="md:col-span-2">
+              <label for="area-input" class="block mb-2 font-medium">Diện tích dự án (m²)</label>
+              <input type="number" id="area-input" class="calculator-input" placeholder="Nhập diện tích dự án..." min="1">
+            </div>
+            <div class="md:col-span-2">
+              <label for="message" class="block mb-2 font-medium">Mô tả chi tiết dự án</label>
+              <textarea id="message" rows="4" class="calculator-input" placeholder="Mô tả chi tiết về dự án của bạn..."></textarea>
+            </div>
+            <div class="md:col-span-2 text-center">
+              <button type="submit" class="knauf-btn-primary px-8 py-3 rounded-full font-bold btn-hover-effect">
+                GỬI YÊU CẦU BÁO GIÁ <i class="fas fa-paper-plane ml-2"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[var(--knauf-blue)] text-white py-12">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <img src="logo.png" alt="Trường Thọ" class="h-24 mb-3" loading="lazy">
+          <p class="opacity-90">Công Ty TNHH Vật Tư Nội Thất Trường Thọ</p>
+          
+          <div class="flex space-x-4 mt-4">
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="YouTube">
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a href="#" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://zalo.me/0901500299" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center hover:bg-[var(--knauf-orange)] transition" aria-label="Zalo">
+              <i class="fab fa-zalo"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">KHO HÀNG</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Hạ Long: Ô số 18-19-20, Lô C14 KĐT Cao Xanh Hà Khánh A, Phường Cao Xanh, Hạ Long, Quảng Ninh</span>
+            </p>
+            <p class="mb-2 flex items-start">
+              <i class="fas fa-map-marker-alt mt-1 mr-2 text-[var(--knauf-orange)]"></i>
+              <span>Kho Cẩm Phả: Số 1 đường Thắng Lợi, Phường Cẩm Phả, tỉnh Quảng Ninh</span>
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">LIÊN HỆ</h3>
+          <address class="not-italic opacity-90">
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Hạ Long: 0901 500 299 - 0902 004 388
+            </p>
+            <p class="mb-2 flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-[var(--knauf-orange)]"></i>
+              Kho Cẩm Phả: 093 688 4556
+            </p>
+            <p class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-[var(--knauf-orange)]"></i>
+              truongthocompany2020@gmail.com
+            </p>
+          </address>
+        </div>
+        
+        <div>
+          <h3 class="text-lg font-bold mb-4 text-[var(--knauf-orange)]">ĐĂNG KÝ NHẬN TIN</h3>
+          <p class="mb-4 opacity-90">Nhận thông tin khuyến mãi và tư vấn miễn phí</p>
+          <form class="flex">
+            <input type="email" placeholder="Email của bạn" class="px-4 py-2 rounded-l-md w-full focus:outline-none text-gray-800">
+            <button type="submit" class="bg-[var(--knauf-orange)] px-4 py-2 rounded-r-md" aria-label="Đăng ký">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/20 mt-8 pt-8 text-center opacity-80 text-sm">
+        <p>© 2020 Công Ty TNHH Vật Tư Nội Thất Trường Thọ. Bảo lưu mọi quyền.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Dynamic greeting
+    function updateGreeting() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greetingIcon = document.getElementById('greeting-icon');
+      const greetingMessage = document.getElementById('greeting-message');
+      
+      if (hour >= 5 && hour < 12) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-yellow-500';
+        greetingMessage.textContent = 'Chào buổi sáng! Chúc bạn một ngày tốt lành';
+      } else if (hour >= 12 && hour < 18) {
+        greetingIcon.className = 'fas fa-sun mr-2 text-orange-500';
+        greetingMessage.textContent = 'Chào buổi chiều! Chúc bạn làm việc hiệu quả';
+      } else if (hour >= 18 && hour < 22) {
+        greetingIcon.className = 'fas fa-moon mr-2 text-blue-400';
+        greetingMessage.textContent = 'Chào buổi tối! Chúc bạn buổi tối vui vẻ';
+      } else {
+        greetingIcon.className = 'fas fa-star mr-2 text-purple-400';
+        greetingMessage.textContent = 'Chào bạn! Cảm ơn bạn đã ghé thăm Trường Thọ';
+      }
+    }
+    updateGreeting();
+    setInterval(updateGreeting, 60000);
+
+    // Price Calculator
+    function calculatePrice() {
+      const area = parseFloat(document.getElementById('area').value);
+      const materialSelect = document.getElementById('material');
+      const materialPrice = parseFloat(materialSelect.options[materialSelect.selectedIndex]?.dataset.price || 0);
+      const design = document.getElementById('design').checked;
+      const installation = document.getElementById('installation').checked;
+      
+      if (!area || !materialPrice) {
+        alert('Vui lòng nhập đầy đủ thông tin!');
+        return;
+      }
+      
+      let totalPrice = area * materialPrice;
+      
+      if (design) {
+        totalPrice += area * 50000;
+      }
+      
+      if (installation) {
+        totalPrice += area * 100000;
+      }
+      
+      document.getElementById('total-price').textContent = totalPrice.toLocaleString('vi-VN') + ' VNĐ';
+      document.getElementById('result').style.display = 'block';
+    }
+
+    // Scroll animations
+    const animateOnScroll = () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      document.querySelectorAll('.fade-in-up, .title-underline').forEach(el => {
+        observer.observe(el);
+      });
+    };
+
+    // Form validation
+    const quoteForm = document.getElementById('quote-form');
+    if (quoteForm) {
+      quoteForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        let isValid = true;
+        
+        // Clear previous errors
+        document.querySelectorAll('.error').forEach(el => {
+          el.classList.add('hidden');
+        });
+        
+        // Validate name
+        const nameInput = document.getElementById('name');
+        if (!nameInput.value.trim()) {
+          nameInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        // Validate phone
+        const phoneInput = document.getElementById('phone');
+        const phoneRegex = /^\d{10,11}$/;
+        if (!phoneInput.value.trim()) {
+          phoneInput.nextElementSibling.textContent = 'Vui lòng nhập số điện thoại';
+          phoneInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        } else if (!phoneRegex.test(phoneInput.value.trim())) {
+          phoneInput.nextElementSibling.textContent = 'Số điện thoại không hợp lệ';
+          phoneInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        // Validate project type
+        const projectTypeInput = document.getElementById('project-type');
+        if (!projectTypeInput.value) {
+          projectTypeInput.nextElementSibling.classList.remove('hidden');
+          isValid = false;
+        }
+        
+        if (isValid) {
+          document.getElementById('success-message').style.display = 'block';
+          quoteForm.reset();
+          
+          setTimeout(() => {
+            document.getElementById('success-message').style.display = 'none';
+          }, 5000);
+        }
+      });
+    }
+
+    // Initialize animations
+    window.addEventListener('load', () => {
+      animateOnScroll();
+    });
+
+    // Header scroll behavior
+    let lastScroll = 0;
+    const header = document.querySelector('.knauf-header');
+    let scrollTimeout;
+    
+    function handleScroll() {
+      const currentScroll = window.pageYOffset;
+      
+      if (currentScroll <= 0) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+        return;
+      }
+      
+      if (currentScroll > lastScroll && !header.classList.contains('header-hidden')) {
+        header.classList.remove('header-visible');
+        header.classList.add('header-hidden');
+      } else if (currentScroll < lastScroll && header.classList.contains('header-hidden')) {
+        header.classList.remove('header-hidden');
+        header.classList.add('header-visible');
+      }
+      
+      lastScroll = currentScroll;
+    }
+    
+    window.addEventListener('scroll', () => {
+      clearTimeout(scrollTimeout);
+      scrollTimeout = setTimeout(handleScroll, 50);
+    });
+
+    // Back to top button
+    const backToTopButton = document.querySelector('.back-to-top');
+    backToTopButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('show');
+      } else {
+        backToTopButton.classList.remove('show');
+      }
+    });
+    
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+    const mainNav = document.querySelector('.knauf-header nav');
+    
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mainNav.classList.toggle('active');
+      });
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
